@@ -1,9 +1,9 @@
 # Log
 
-Append-only, newest at top. Format: `## 2026-11-29 — growth | GSC flat (8 impr / 2 clicks), no re-crawls; human 234 (AI 49 ↑); box rebooted 11-28 12:58Z, healthy; audit: magda-tsagani + gerbert-morales Wikidata ±1 day, rescans no-op → needs Alex; no change
-Report: analyses/stillcasting-growth/2026-11-29.md. OAI-SearchBot ~11k req/h left unthrottled (load fine). New Unassigned bot cohort (35 sessions) passed GA filter — watch.
+Append-only, newest at top. Format: `## YYYY-MM-DD — <op> | <title>`.
 
-## YYYY-MM-DD — <op> | <title>`.
+## 2026-11-29 — growth | GSC flat (8 impr / 2 clicks), no re-crawls; human 234 (AI 49 ↑); box rebooted 11-28 12:58Z, healthy; audit: magda-tsagani + gerbert-morales Wikidata ±1 day, rescans no-op → needs Alex; no change
+Report: analyses/stillcasting-growth/2026-11-29.md. OAI-SearchBot ~11k req/h left unthrottled (load fine). New Unassigned bot cohort (35 sessions) passed GA filter — watch.
 
 ## 2026-11-28 — incident | OCI box hung (all sites down ~11:23–12:58 UTC, degraded from 05:00 UTC) → rebooted from the console
 - Symptom: no ping/SSH/HTTPS; console showed instance **Running**, public IP intact, monitoring charts empty (agent silent) → OS hang.
