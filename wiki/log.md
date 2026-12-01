@@ -2,6 +2,8 @@
 
 Append-only, newest at top. Format: `## YYYY-MM-DD — <op> | <title>`.
 
+## 2026-12-01 — growth | GSC flat (9 impr / 2 clicks), no re-crawls; real human 112 → 154 (AI 78, organic 76); OAI-SearchBot burst over (11k → 1.1k req/h); box healthy, /data 73 %; audit 49 OK + 3 Wikidata ±day mismatches (new: marva-nabili), rescans no-op → needs Alex; no change
+
 ## 2026-11-29 — growth | GSC flat (8 impr / 2 clicks), no re-crawls; human 234 (AI 49 ↑); box healthy after 11-28 hang/reboot; audit: magda-tsagani + gerbert-morales Wikidata ±1 day, rescans no-op → needs Alex; no change
 Report: analyses/stillcasting-growth/2026-11-29.md. OAI-SearchBot ~11k req/h left unthrottled (load fine). New Unassigned bot cohort (35 sessions) passed GA filter — watch.
 

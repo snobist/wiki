@@ -47,6 +47,7 @@ Catalog of every page. One line each. Update on every ingest. (Wiki root: `~/Doc
 
 ## Analyses
 - `analyses/stillcasting-growth/` — dated reports from the scheduled growth run (from 2026-10-06).
+  - `stillcasting-growth/2026-12-01.md` — GSC 9 impr / 2 clicks flat; real human +38 % (AI 78, organic 76); OAI-SearchBot burst ended; audit 3 day-level mismatches (rescans no-op, needs Alex); no change.
   - `stillcasting-growth/2026-11-29.md` — GSC 8 impr / 2 clicks flat; post-11-28-incident box healthy; OAI-SearchBot ~11k/h unthrottled; audit 2 day-level mismatches (rescans no-op, needs Alex); no change.
   - `stillcasting-growth/2026-11-27.md` — GSC 8 impr / 2 clicks; OAI-SearchBot ~10k/h left unthrottled; audit 1 mismatch rescanned; no change.
   - `stillcasting-growth/2026-11-25.md` — GSC 5 impr / 1 click, sitemap re-fetched; audit clean; numeric person URLs OK; no change.
