@@ -51,6 +51,11 @@ What the run may do about it (this is the ONE exception to "no production writes
 - Since 2026-11-05 the checker truncates Wikidata P570 to its precision (year-only "2026", month-only "2026-10"), so `WIKIDATA_MISMATCH` means a real day/month/year disagreement.
 - `NAME_TWIN` and popular `UNCONFIRMED` → report with both records' slugs for Alex; never change status or dates directly (no SQL, no PATCH).
 - `FUTURE_DATE` (added 2026-11-01; checked first) → since v1.267.68 the scanner ignores future death dates and reverts TMDb-only ones, so queue a rescan like the mismatches; list under "Needs Alex" only if it survives the rescan.
+- **Missed-death audit (since 2026-12-02, every run):** `python3 ~/Documents/wiki/bin/stillcasting-missed-death-check.py --days 14 --json $OUT/missed-deaths.json`
+  — Wikipedia "Deaths in YEAR" entries → Wikidata item → our persons that are NOT deceased. Put a "Missed-death audit" table in the report
+  even when it is 0. "Jobs ran / tasks succeeded" is NOT evidence that deaths are fresh (Alex, 2026-12-01: the report missed that Weikert,
+  McGuinness, Noguchi, Drummie were still "living"). A MISSED row → queue `wiki_scan_person_task` (queue `wiki-scans`) only if the person's
+  status is `presumed_deceased`; otherwise list it under Needs Alex (the Wikidata scan writes a date but does NOT flip a living person).
 - Also report anything with `date_of_death` in the future. Put a "False-death audit" table in the report even when everything is OK.
 
 ## 3. Assess (write the report first, then decide)

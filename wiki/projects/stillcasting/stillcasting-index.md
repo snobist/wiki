@@ -28,6 +28,8 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
+## Release 2026-12-02 — v1.267.103 + v1.267.104: Wikipedia deaths checker matches people we hold by Wikidata item even without an entertainment keyword ({{ill}} entries excluded), re-reads non-keyword entries for 24 runs (descriptions grow: Drummie "guitarist" → "songwriter"), one-time 60-day backfill (Redis `wp_deaths_qid_backfill:<year>`, SET NX). .104: section redirects never resolve ("Chris Campbell (bassist)" → "Bob Seger#…" would have killed Bob Seger), DOB must agree with Wikipedia age on the Wikidata path. First run marked Weikert, Duthilleul, Meheut, Maceo Parker, **Warren Buffett** (12-01, verified: CNBC + Wikidata). Alex's go. Open: Celery beat AND host cron `/home/ubuntu/death_check.sh` both run the checker at :15 (race; remove the cron).
+
 ## Release 2026-11-12 — v1.267.88: Caddy 403s `User-Agent ~ (?i)lightpanda` (headless swarm, nightly 502 minute); nginx `worker_connections 2048` (was default 512). Alex's go, not a growth run.
 
 ## Release 2026-11-09 — v1.267.70: robots.txt `Crawl-delay: 2` for ClaudeBot (was ~39k req/h; growth run).

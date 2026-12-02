@@ -9,6 +9,8 @@ Append-only, newest at top. Format: `## YYYY-MM-DD — <op> | <title>`.
 - Diff: +2 EQAC lots (15 @ $462.40 on 2026-11-09; 12 @ $467.36 on 2026-11-18); nothing removed. IBKR 37 lots / 9 positions;
   Fidelity RSU untouched (6 lots, 649 ORCL). Dashboard: EQAC.SW 124.9448 sh; Investments cost $346,728, value $382,021 (+10.2%).
 
+## 2026-12-02 — fix | stillcasting missed deaths: Wikipedia checker now matches by Wikidata item (v1.267.103, hotfix .104 section-redirect + DOB guard); 7 rescans; Buffett/Weikert/Maceo Parker/Meheut/Duthilleul caught; new bin/stillcasting-missed-death-check.py → 0 missed (30 d); runbook 2b adds Missed-death audit. Open: duplicate host cron for the checker
+
 ## 2026-12-01 — growth | GSC flat (9 impr / 2 clicks), no re-crawls; real human 112 → 154 (AI 78, organic 76); OAI-SearchBot burst over (11k → 1.1k req/h); box healthy, /data 73 %; audit 49 OK + 3 Wikidata ±day mismatches (new: marva-nabili), rescans no-op → needs Alex; no change
 
 ## 2026-11-29 — growth | GSC flat (8 impr / 2 clicks), no re-crawls; human 234 (AI 49 ↑); box healthy after 11-28 hang/reboot; audit: magda-tsagani + gerbert-morales Wikidata ±1 day, rescans no-op → needs Alex; no change
