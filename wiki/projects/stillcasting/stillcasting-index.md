@@ -28,6 +28,15 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
+## Dev environment 2026-12-03 — dev.stillcasting.app:8081 revived (Alex's go)
+Light dev stack, no compose/Caddyfile change: containers `stillcasting-dev-{frontend,backend,redis,nginx}` on `stillcasting_default`,
+built from `/home/ubuntu/stillcasting-dev` (develop). Backend uses the **production DB read-only** (`PGOPTIONS=-c default_transaction_read_only=on`),
+own Redis (`dev-redis`), prod media mounted `:ro`. `stillcasting-dev-nginx` carries the aliases `staging-nginx` (80 → frontend) and
+`staging-backend` (8000: `/media/` from the volume, rest → dev backend), which Caddy's existing dev block already proxies to.
+Redeploy: run the dev-up script again (git reset to origin/develop, rebuild, recreate). Costs ~3 GB on /data (72 → 78 %). Old full staging stack stays down.
+Note: backend runs `alembic upgrade head` on start — read-only session means a develop branch with a new migration will fail to start on dev (by design).
+- First use: homepage redesign on develop (7f6b72d): dark hero, Explore circles, "Remembered in <year>" (`/homepage/remembered-this-year`). Not on prod.
+
 ## Release 2026-12-02 — v1.267.103 + v1.267.104: Wikipedia deaths checker matches people we hold by Wikidata item even without an entertainment keyword ({{ill}} entries excluded), re-reads non-keyword entries for 24 runs (descriptions grow: Drummie "guitarist" → "songwriter"), one-time 60-day backfill (Redis `wp_deaths_qid_backfill:<year>`, SET NX). .104: section redirects never resolve ("Chris Campbell (bassist)" → "Bob Seger#…" would have killed Bob Seger), DOB must agree with Wikipedia age on the Wikidata path. First run marked Weikert, Duthilleul, Meheut, Maceo Parker, **Warren Buffett** (12-01, verified: CNBC + Wikidata). Alex's go. Host cron `/home/ubuntu/death_check.sh` removed 2026-12-02 on Alex's go (crontab backup `/home/ubuntu/crontab-backup-2026-12-02.txt`; script + log kept); the checker now runs only from Celery beat (`hourly-wikipedia-deaths-check`, :15).
 
 ## Release 2026-11-12 — v1.267.88: Caddy 403s `User-Agent ~ (?i)lightpanda` (headless swarm, nightly 502 minute); nginx `worker_connections 2048` (was default 512). Alex's go, not a growth run.

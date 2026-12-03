@@ -1,6 +1,9 @@
 # Log
 
-Append-only, newest at top. Format: `## 2026-12-03 — growth | stillcasting: GSC 12 impr / 1 click flat; real human 193/wk (+25 %, AI 117); healthy v1.267.104; false-death audit 5 day-level mismatches (5 rescans: marva-nabili fixed, 4 need Alex incl. dicken-ashworth 7 days off); missed deaths 0/263; no change
+Append-only, newest at top. Format: `## 2026-12-03 — change | stillcasting homepage redesign on develop + dev.stillcasting.app:8081 revived (read-only prod DB); not released
+- develop 201b1ff..7f6b72d: hero, Explore circles, Remembered in <year> section + endpoint; box tests green (381 / jest 67 / build). Prod untouched.
+
+## 2026-12-03 — growth | stillcasting: GSC 12 impr / 1 click flat; real human 193/wk (+25 %, AI 117); healthy v1.267.104; false-death audit 5 day-level mismatches (5 rescans: marva-nabili fixed, 4 need Alex incl. dicken-ashworth 7 days off); missed deaths 0/263; no change
 - Report: analyses/stillcasting-growth/2026-12-03.md
 
 ## YYYY-MM-DD — <op> | <title>`.
