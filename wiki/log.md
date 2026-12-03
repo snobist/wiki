@@ -1,6 +1,9 @@
 # Log
 
-Append-only, newest at top. Format: `## YYYY-MM-DD — <op> | <title>`.
+Append-only, newest at top. Format: `## 2026-12-03 — growth | stillcasting: GSC 12 impr / 1 click flat; real human 193/wk (+25 %, AI 117); healthy v1.267.104; false-death audit 5 day-level mismatches (5 rescans: marva-nabili fixed, 4 need Alex incl. dicken-ashworth 7 days off); missed deaths 0/263; no change
+- Report: analyses/stillcasting-growth/2026-12-03.md
+
+## YYYY-MM-DD — <op> | <title>`.
 
 ## 2026-12-02 — change | MAS portfolio: IBKR lots refreshed from Flex XML (as of 2026-12-01)
 - Source `~/Downloads/PortfolioLots.xml` (Flex OpenPositions, LOT detail, **XML** — the bot only parses CSV). Converted to the
