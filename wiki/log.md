@@ -1,6 +1,9 @@
 # Log
 
-Append-only, newest at top. Format: `## 2026-12-03 — change | stillcasting homepage redesign on develop + dev.stillcasting.app:8081 revived (read-only prod DB); not released
+Append-only, newest at top. Format: `## 2026-12-03 — change | stillcasting: curated 'Remembered in 2026' (43 widely known actors, Wikidata-checked) + sidebar/top bar redesign on develop 5be938e; dev only
+- New bin/stillcasting-remembered-candidates.py for future additions. Box tests 382 passed / jest 67 / build green. Not released.
+
+## 2026-12-03 — change | stillcasting homepage redesign on develop + dev.stillcasting.app:8081 revived (read-only prod DB); not released
 - develop 201b1ff..7f6b72d: hero, Explore circles, Remembered in <year> section + endpoint; box tests green (381 / jest 67 / build). Prod untouched.
 
 ## 2026-12-03 — growth | stillcasting: GSC 12 impr / 1 click flat; real human 193/wk (+25 %, AI 117); healthy v1.267.104; false-death audit 5 day-level mismatches (5 rescans: marva-nabili fixed, 4 need Alex incl. dicken-ashworth 7 days off); missed deaths 0/263; no change

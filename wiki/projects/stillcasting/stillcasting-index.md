@@ -35,6 +35,9 @@ own Redis (`dev-redis`), prod media mounted `:ro`. `stillcasting-dev-nginx` carr
 `staging-backend` (8000: `/media/` from the volume, rest → dev backend), which Caddy's existing dev block already proxies to.
 Redeploy: run the dev-up script again (git reset to origin/develop, rebuild, recreate). Costs ~3 GB on /data (72 → 78 %). Old full staging stack stays down.
 Note: backend runs `alembic upgrade head` on start — read-only session means a develop branch with a new migration will fail to start on dev (by design).
+- "Remembered in <year>" is a **hand-curated** list since 5be938e: `backend/src/stillcasting_api/remembered.py` (2026: 43 actors).
+  Top up with `bin/stillcasting-remembered-candidates.py` (Wikidata sitelinks + actor occupation + P570 date check). Popularity-only
+  ranking was rejected by Alex (soap actors, politicians with documentary credits). Sidebar/top bar restyled (amber active, icons).
 - First use: homepage redesign on develop (7f6b72d): dark hero, Explore circles, "Remembered in <year>" (`/homepage/remembered-this-year`). Not on prod.
 
 ## Release 2026-12-02 — v1.267.103 + v1.267.104: Wikipedia deaths checker matches people we hold by Wikidata item even without an entertainment keyword ({{ill}} entries excluded), re-reads non-keyword entries for 24 runs (descriptions grow: Drummie "guitarist" → "songwriter"), one-time 60-day backfill (Redis `wp_deaths_qid_backfill:<year>`, SET NX). .104: section redirects never resolve ("Chris Campbell (bassist)" → "Bob Seger#…" would have killed Bob Seger), DOB must agree with Wikipedia age on the Wikidata path. First run marked Weikert, Duthilleul, Meheut, Maceo Parker, **Warren Buffett** (12-01, verified: CNBC + Wikidata). Alex's go. Host cron `/home/ubuntu/death_check.sh` removed 2026-12-02 on Alex's go (crontab backup `/home/ubuntu/crontab-backup-2026-12-02.txt`; script + log kept); the checker now runs only from Celery beat (`hourly-wikipedia-deaths-check`, :15).
