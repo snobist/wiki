@@ -25,7 +25,7 @@ def curated(year: int) -> set[str]:
     tree = ast.parse(src)
     for node in ast.walk(tree):
         if isinstance(node, ast.AnnAssign) and getattr(node.target, "id", "") == "REMEMBERED":
-            return set(ast.literal_eval(node.value).get(year, []))
+            return {e[0] if isinstance(e, tuple) else e for e in ast.literal_eval(node.value).get(year, [])}
     return set()
 
 
