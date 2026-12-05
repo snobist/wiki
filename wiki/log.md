@@ -1,10 +1,10 @@
 # Log
 
-Append-only, newest at top. Format: `## 2026-12-03 — change | stillcasting: curated 'Remembered in 2026' (43 widely known actors, Wikidata-checked) + sidebar/top bar redesign on develop 5be938e; dev only
-- New bin/stillcasting-remembered-candidates.py for future additions. Box tests 382 passed / jest 67 / build green. Not released.
-
 ## 2026-12-05 — growth | GSC 15 impr / 1 click flat; human 219/wk (+13 %); false-death audit 3 day-level mismatches (rescans no-op); missed 0; no change
 Report: analyses/stillcasting-growth/2026-12-05.md. No change: develop carries 9 unreleased homepage-redesign commits, so a release would ship them without Alex's go. SSH to the box hung intermittently. Open: dicken-ashworth date (WD 11-20 vs 11-27), redesign release decision.
+
+Append-only, newest at top. Format: `## 2026-12-03 — change | stillcasting: curated 'Remembered in 2026' (43 widely known actors, Wikidata-checked) + sidebar/top bar redesign on develop 5be938e; dev only
+- New bin/stillcasting-remembered-candidates.py for future additions. Box tests 382 passed / jest 67 / build green. Not released.
 
 ## 2026-12-03 — change | stillcasting homepage redesign on develop + dev.stillcasting.app:8081 revived (read-only prod DB); not released
 - develop 201b1ff..7f6b72d: hero, Explore circles, Remembered in <year> section + endpoint; box tests green (381 / jest 67 / build). Prod untouched.
