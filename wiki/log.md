@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-07 — change | stillcasting dev (b408ba2, not on prod): portrait fills its frame; /statistics Movies/TV also filter causes of death
+- /data audit (76 %, 53 of 74 G), nothing deleted: media volume 36 G = posters w500 15.9, posters w300 7.1, profiles w342 8.5, profiles w185 3.3, wiki photos 1.3, display 0.4. Not referenced by any DB row: 2.0 G. Photos of noindex people that TMDb also has: 2.3 G. Kasm chromium image 2.6 G is probably re-pulled after every hourly prune (log shows the same 2.638 G). MAS prod + staging images 2 G each. Open: Alex's choice.
+
 ## 2026-12-07 — release | stillcasting v1.267.105 live 19:29 UTC: redesign, new search, search log (migration 0032), honesty fixes, death-date rule
 - The GitHub deploy Action had not reached the box after 10 min (same as 11-04, cause not visible without Actions access), so on Alex's "deploy to prod" the workflow script was run by hand (`~/.prod-round/deploy.sh`). 5 × 502 during the switchover, then clean. Open: why the Action did not deploy; first disputed death dates are queued by the 05:00 UTC IMDb sync on 12-08.
 
