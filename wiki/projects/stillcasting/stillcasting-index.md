@@ -28,6 +28,8 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
+## Release 2026-12-07 — v1.267.107: banner film link covers the slide; sortable cast columns (`lib/castSort.ts` and `_SORT_COLUMNS` in routers/titles.py must match).
+
 ## Release 2026-12-07 — v1.267.106: list rows open from anywhere (`ui/RowLink`, use it for new lists), portrait frame exact 2:3, cause counts follow Movies/TV.
 
 ## Release 2026-12-07 — v1.267.105: redesign on every page, search rebuild, `search_log`, honest counts/ages, Wikidata+IMDb death-date rule. Deployed by hand (Action did not reach the box).

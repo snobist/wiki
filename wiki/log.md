@@ -1,6 +1,8 @@
 # Log
 
-## 2026-12-07 — change | stillcasting dev (not on prod): banner opens the film from anywhere (real link over the slide, for phones); every cast column sorts
+## 2026-12-07 — release | stillcasting v1.267.107 live 23:05 UTC: banner opens the film from anywhere, every cast column sorts (deployed by the GitHub Action)
+
+## 2026-12-07 — change | stillcasting: banner opens the film from anywhere (real link over the slide, for phones); every cast column sorts
 - Sort rules live twice and must match: `frontend/src/lib/castSort.ts` (small casts) and `_SORT_COLUMNS` in `routers/titles.py` (paged casts). Phones have a sort menu + "died at N".
 
 ## 2026-12-07 — release | stillcasting v1.267.106 live 22:13 UTC: whole list rows clickable (RowLink), portrait frame, /statistics Movies/TV filter causes
