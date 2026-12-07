@@ -1,8 +1,11 @@
 # Log
 
+## 2026-12-07 — change | stillcasting: Wikidata + IMDb overrule a wrong TMDb death date (develop 4e13e01, not on prod)
+- `_agreed_death_date` in scanner_service: IMDb death year ≠ TMDb, IMDb birth year = ours, Wikidata has one exact date in IMDb's year → that date, with provenance `wikidata_imdb_date`. daily_imdb_sync queues up to 100 disputed people a day. Dry run: 174 of 405 disputed would change (242 before the birth-year check, which blocks namesakes such as charles-simon). Box tests 429 / 18 / jest 84. Starts on release.
+
 ## 2026-12-07 — change | stillcasting honesty fixes after ChatGPT/Claude assessments (develop 9da8197 + follow-up, dev only)
 - Film pages say how many cast members are confirmed; year-only deaths are shown, counted and filterable; dead people are never aged to today ("87 or 88"); meta descriptions no longer claim unverified people are alive. Remembered list sorts by date, newest first.
-- Measured: 1.07M unverified people; a Wikidata/IMDb pass could supply a birth year for only a few per cent. Bob Penny: TMDb 2023-01-25 is wrong, Wikidata + IMDb say 2022-12-25; 737 people have a death year that differs from IMDb. Open: Alex's go for a Wikidata+IMDb-beat-TMDb date rule.
+- Measured: 1.07M unverified people; a Wikidata/IMDb pass could supply a birth year for only a few per cent. Bob Penny: TMDb 2023-01-25 is wrong, Wikidata + IMDb say 2022-12-25; 737 people have a death year that differs from IMDb. Date rule: see entry above.
 
 ## 2026-12-07 — change | stillcasting search rebuilt (votes ranking, typo-tolerant names, people first), green removed, film/person/statistics polish (develop, dev only)
 - 33 trial searches correct on dev. Open: Alex's review, then release (migration 0032 search_log).

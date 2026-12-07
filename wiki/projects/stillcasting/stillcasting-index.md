@@ -55,6 +55,7 @@ own Redis (`dev-redis`), prod media mounted `:ro`. `stillcasting-dev-nginx` carr
 `staging-backend` (8000: `/media/` from the volume, rest → dev backend), which Caddy's existing dev block already proxies to.
 Redeploy: run the dev-up script again (git reset to origin/develop, rebuild, recreate). Costs ~3 GB on /data (72 → 78 %). Old full staging stack stays down.
 Note: backend runs `alembic upgrade head` on start — read-only session means a develop branch with a new migration will fail to start on dev (by design).
+- Death dates: TMDb, unless IMDb + Wikidata agree against it (`_agreed_death_date`, scanner_service; from the next release). Do not "fix" such dates by hand.
 - Ages: frontend `ageText` (lib/utils) and backend `person_age` (utils.py) are the only age rules; death known by year only (`death_year`, IMDb) prints "87 or 88".
 - "Remembered in <year>" is a **hand-curated** list since 5be938e: `backend/src/stillcasting_api/remembered.py` (2026: 11 household names with curated role captions, since 4141b90; Alex rejected the 43-name list as too obscure).
   Top up with `bin/stillcasting-remembered-candidates.py` (Wikidata sitelinks + actor occupation + P570 date check). Popularity-only
