@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-07 — change | stillcasting honesty fixes after ChatGPT/Claude assessments (develop 9da8197 + follow-up, dev only)
+- Film pages say how many cast members are confirmed; year-only deaths are shown, counted and filterable; dead people are never aged to today ("87 or 88"); meta descriptions no longer claim unverified people are alive. Remembered list sorts by date, newest first.
+- Measured: 1.07M unverified people; a Wikidata/IMDb pass could supply a birth year for only a few per cent. Bob Penny: TMDb 2023-01-25 is wrong, Wikidata + IMDb say 2022-12-25; 737 people have a death year that differs from IMDb. Open: Alex's go for a Wikidata+IMDb-beat-TMDb date rule.
+
 ## 2026-12-07 — change | stillcasting search rebuilt (votes ranking, typo-tolerant names, people first), green removed, film/person/statistics polish (develop, dev only)
 - 33 trial searches correct on dev. Open: Alex's review, then release (migration 0032 search_log).
 
