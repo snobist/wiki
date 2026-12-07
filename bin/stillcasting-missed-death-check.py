@@ -29,14 +29,28 @@ def _get(params, post=False):
     raise RuntimeError("Wikipedia keeps rate-limiting (429)")
 
 
-def entries(year, since):
-    page = _get({"action": "query", "titles": f"Deaths_in_{year}", "prop": "revisions", "rvprop": "content",
-                 "format": "json", "formatversion": 2})
-    text = page["query"]["pages"][0]["revisions"][0]["content"]
+def pages(since, today):
+    """"Deaths in <year>" holds only the current month; early in a month the previous ones are moved to
+    "Deaths in <Month> <year>" (2026-12-07: 23-30 November silently dropped out of the audit). Read both."""
+    names = list(MONTHS)
+    out = [(y, f"Deaths_in_{y}") for y in sorted({since.year, today.year})]
+    y, m = since.year, since.month
+    while (y, m) <= (today.year, today.month):
+        out.append((y, f"Deaths_in_{names[m - 1].capitalize()}_{y}"))
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+    return out
+
+
+def entries(year, title, since):
+    page = _get({"action": "query", "titles": title, "prop": "revisions", "rvprop": "content",
+                 "format": "json", "formatversion": 2})["query"]["pages"][0]
+    if not page.get("revisions"):   # month page not created yet
+        return
+    text = page["revisions"][0]["content"]
     month = day = None
     for line in text.splitlines():
         line = line.strip()
-        if m := re.match(r"^==\s*([A-Za-z]+)\s*==$", line):
+        if m := re.match(r"^==\s*([A-Za-z]+)(?:\s+\d{4})?\s*==$", line):
             month, day = MONTHS.get(m.group(1).lower()), None
             continue
         if m := re.match(r"^===\s*(\d+)\s*===$", line):
@@ -82,8 +96,13 @@ def main():
     today = dt.date.today()
     since = today - dt.timedelta(days=a.days)
     rows = []
-    for year in sorted({since.year, today.year}):
-        rows += list(entries(year, since))
+    for year, title in pages(since, today):
+        rows += list(entries(year, title, since))
+    rows = list(dict.fromkeys(rows))
+    covered = {d for _, d, _ in rows}
+    gaps = [str(since + dt.timedelta(days=i)) for i in range(a.days) if since + dt.timedelta(days=i) not in covered]
+    if gaps:
+        print("WARNING: no Wikipedia entries parsed for", ", ".join(gaps), "- the audit does not cover these days")
     by_title = {t: (d, desc) for t, d, desc in rows}
     title_qid = qids(list(by_title))
     if not title_qid:
