@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-07 — release | stillcasting v1.267.105 live 19:29 UTC: redesign, new search, search log (migration 0032), honesty fixes, death-date rule
+- The GitHub deploy Action had not reached the box after 10 min (same as 11-04, cause not visible without Actions access), so on Alex's "deploy to prod" the workflow script was run by hand (`~/.prod-round/deploy.sh`). 5 × 502 during the switchover, then clean. Open: why the Action did not deploy; first disputed death dates are queued by the 05:00 UTC IMDb sync on 12-08.
+
 ## 2026-12-07 — change | stillcasting: Wikidata + IMDb overrule a wrong TMDb death date (develop 4e13e01, not on prod)
 - `_agreed_death_date` in scanner_service: IMDb death year ≠ TMDb, IMDb birth year = ours, Wikidata has one exact date in IMDb's year → that date, with provenance `wikidata_imdb_date`. daily_imdb_sync queues up to 100 disputed people a day. Dry run: 174 of 405 disputed would change (242 before the birth-year check, which blocks namesakes such as charles-simon). Box tests 429 / 18 / jest 84. Starts on release.
 

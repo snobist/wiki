@@ -28,21 +28,23 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
-## Search rebuilt 2026-12-07 (night) — develop, dev only, not released
+## Release 2026-12-07 — v1.267.105: redesign on every page, search rebuild, `search_log`, honest counts/ages, Wikidata+IMDb death-date rule. Deployed by hand (Action did not reach the box).
+
+## Search rebuilt 2026-12-07 (night) — released in v1.267.105
 - Ranking = how many people ever rated a title (TMDb votes) × how well the name fits. `popularity` is weekly traffic and put a 2023 namesake above Home Alone (1990).
 - `backend/.../data/title_votes.json`: ~9,760 most-rated films + ~9,780 series with names; refresh with `bin/stillcasting-title-votes.sh` 1–2×/year. Newer titles rank by popularity.
 - `services/name_index.py`: matching without accents/punctuation/spaces, only from word starts (spiderman, xmen, et, amelie, penelope cruz). Person index = popularity ≥ 1, rebuilt every 6 h in memory.
 - `people_first` when the query is a person; films and series share one `rank`; adult titles excluded; a failed save of TMDb results no longer breaks search. Tests: `test_search_ranking.py`.
 - No green anywhere (`no-green.test.ts` guards it; TMDb logo excepted). Test + dev deploy now run detached on the box (`~/.dev-round`), since dropped SSH killed two rounds.
 
-## One page pattern + search log 2026-12-07 (evening) — develop, dev only, not released
+## One page pattern + search log 2026-12-07 (evening) — released in v1.267.105
 - Every page is built from `frontend/src/components/ui` + `app/ui.css` (Page, PageHeader, StatRow, Section, PersonCard, FilmCard, Pills, rails). Do not add page-specific cards/headers. ~1,300 lines of old CSS removed.
 - One accent: amber = living/interactive, grey/b&w = gone (Alex rejected green). Banner = random 12 of 25 films (`spotlight.py`). Phones: no Explore tiles, short banner.
 - Film walls/actor lists end on full rows (`ui/useColumns.ts`). /born-in films now exclude adult titles.
 - **Search log**: `POST /search/log` → table `search_log` (migration 0032, created on the prod release; no visitor data). Read with `bin/stillcasting-searches.sh [days]`. Nothing is recorded on dev (read-only DB, `SKIP_MIGRATIONS=1`).
 - Dev gotcha: the hourly prune cron can delete a freshly built image; `stillcasting-dev-up.sh` now holds images with placeholder containers.
 
-## Redesign on every page 2026-12-07 — develop 243e754, dev only, not released
+## Redesign on every page 2026-12-07 — released in v1.267.105
 - Banner: `/homepage/spotlight` + `backend/.../spotlight.py` (6 famous films; living in colour, died in b&w; counts from the title-page helpers).
 - Explore circles replaced by `DiscoverTiles` (last survivor, next big birthday, lost this week, birth-year field). Alex disliked the portrait-collage hero and the circles.
 - Site-wide look: dark tokens in `globals.css` + `frontend/src/app/redesign.css`. Amber = interactive, **green = living only**. ThemeToggle is disabled in code, so visitors only see dark.
@@ -55,7 +57,7 @@ own Redis (`dev-redis`), prod media mounted `:ro`. `stillcasting-dev-nginx` carr
 `staging-backend` (8000: `/media/` from the volume, rest → dev backend), which Caddy's existing dev block already proxies to.
 Redeploy: run the dev-up script again (git reset to origin/develop, rebuild, recreate). Costs ~3 GB on /data (72 → 78 %). Old full staging stack stays down.
 Note: backend runs `alembic upgrade head` on start — read-only session means a develop branch with a new migration will fail to start on dev (by design).
-- Death dates: TMDb, unless IMDb + Wikidata agree against it (`_agreed_death_date`, scanner_service; from the next release). Do not "fix" such dates by hand.
+- Death dates: TMDb, unless IMDb + Wikidata agree against it (`_agreed_death_date`, scanner_service; live since v1.267.105). Do not "fix" such dates by hand.
 - Ages: frontend `ageText` (lib/utils) and backend `person_age` (utils.py) are the only age rules; death known by year only (`death_year`, IMDb) prints "87 or 88".
 - "Remembered in <year>" is a **hand-curated** list since 5be938e: `backend/src/stillcasting_api/remembered.py` (2026: 11 household names with curated role captions, since 4141b90; Alex rejected the 43-name list as too obscure).
   Top up with `bin/stillcasting-remembered-candidates.py` (Wikidata sitelinks + actor occupation + P570 date check). Popularity-only
