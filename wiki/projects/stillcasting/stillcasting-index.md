@@ -28,6 +28,13 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
+## Search rebuilt 2026-12-07 (night) — develop, dev only, not released
+- Ranking = how many people ever rated a title (TMDb votes) × how well the name fits. `popularity` is weekly traffic and put a 2023 namesake above Home Alone (1990).
+- `backend/.../data/title_votes.json`: ~9,760 most-rated films + ~9,780 series with names; refresh with `bin/stillcasting-title-votes.sh` 1–2×/year. Newer titles rank by popularity.
+- `services/name_index.py`: matching without accents/punctuation/spaces, only from word starts (spiderman, xmen, et, amelie, penelope cruz). Person index = popularity ≥ 1, rebuilt every 6 h in memory.
+- `people_first` when the query is a person; films and series share one `rank`; adult titles excluded; a failed save of TMDb results no longer breaks search. Tests: `test_search_ranking.py`.
+- No green anywhere (`no-green.test.ts` guards it; TMDb logo excepted). Test + dev deploy now run detached on the box (`~/.dev-round`), since dropped SSH killed two rounds.
+
 ## One page pattern + search log 2026-12-07 (evening) — develop, dev only, not released
 - Every page is built from `frontend/src/components/ui` + `app/ui.css` (Page, PageHeader, StatRow, Section, PersonCard, FilmCard, Pills, rails). Do not add page-specific cards/headers. ~1,300 lines of old CSS removed.
 - One accent: amber = living/interactive, grey/b&w = gone (Alex rejected green). Banner = random 12 of 25 films (`spotlight.py`). Phones: no Explore tiles, short banner.

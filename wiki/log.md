@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-07 — change | stillcasting search rebuilt (votes ranking, typo-tolerant names, people first), green removed, film/person/statistics polish (develop, dev only)
+- 33 trial searches correct on dev. Open: Alex's review, then release (migration 0032 search_log).
+
 ## 2026-12-07 — change | stillcasting: shared page blocks on every page, 25-film banner pool, search log, phone clean-up (develop, dev only)
 - Box tests 388 / worker 18 / jest 80. Open: Alex's review, then release (adds table search_log via migration 0032).
 
