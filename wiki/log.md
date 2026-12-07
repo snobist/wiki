@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-07 — change | stillcasting redesign on all pages, new homepage banner + Discover tiles (develop 243e754, dev only)
+- Box tests 384 / jest 70 / build green. New bin/stillcasting-dev-up.sh. Open: Alex's review, then release to prod.
+
 ## 2026-12-07 — growth | GSC 27 impr / 1 click; human 277/wk (+26 %, ChatGPT 192); false-death audit same 3 day-level mismatches (rescans no-op); missed 0/272 after audit-script fix; no change
 Report: analyses/stillcasting-growth/2026-12-07.md. Fixed bin/stillcasting-missed-death-check.py: it skipped months Wikipedia had moved to "Deaths in <Month> <year>". Open: the production deaths checker reads only the year page too (needs Alex); redesign release decision.
 

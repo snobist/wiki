@@ -28,6 +28,12 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
+## Redesign on every page 2026-12-07 — develop 243e754, dev only, not released
+- Banner: `/homepage/spotlight` + `backend/.../spotlight.py` (6 famous films; living in colour, died in b&w; counts from the title-page helpers).
+- Explore circles replaced by `DiscoverTiles` (last survivor, next big birthday, lost this week, birth-year field). Alex disliked the portrait-collage hero and the circles.
+- Site-wide look: dark tokens in `globals.css` + `frontend/src/app/redesign.css`. Amber = interactive, **green = living only**. ThemeToggle is disabled in code, so visitors only see dark.
+- Dev redeploy script: `bin/stillcasting-dev-up.sh`. It keeps dev-redis: a cold dev cache runs heavy queries on the prod DB (load 8, 504s for minutes).
+
 ## Dev environment 2026-12-03 — dev.stillcasting.app:8081 revived (Alex's go)
 Light dev stack, no compose/Caddyfile change: containers `stillcasting-dev-{frontend,backend,redis,nginx}` on `stillcasting_default`,
 built from `/home/ubuntu/stillcasting-dev` (develop). Backend uses the **production DB read-only** (`PGOPTIONS=-c default_transaction_read_only=on`),
