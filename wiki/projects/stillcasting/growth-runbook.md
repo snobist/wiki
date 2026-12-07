@@ -56,6 +56,8 @@ What the run may do about it (this is the ONE exception to "no production writes
   even when it is 0. "Jobs ran / tasks succeeded" is NOT evidence that deaths are fresh (Alex, 2026-12-01: the report missed that Weikert,
   McGuinness, Noguchi, Drummie were still "living"). A MISSED row → queue `wiki_scan_person_task` (queue `wiki-scans`) only if the person's
   status is `presumed_deceased`; otherwise list it under Needs Alex (the Wikidata scan writes a date but does NOT flip a living person).
+- **Check the entry count, not only the missed count (2026-12-07):** 14 days ≈ 250–300 Wikipedia entries. Wikipedia moves finished months from "Deaths in <year>" to
+  "Deaths in <Month> <year>"; the script reads both since 2026-12-07 and prints a WARNING for days without entries. A "0 missed" with a WARNING is not a pass.
 - Also report anything with `date_of_death` in the future. Put a "False-death audit" table in the report even when everything is OK.
 
 ## 3. Assess (write the report first, then decide)

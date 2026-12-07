@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-07 — growth | GSC 27 impr / 1 click; human 277/wk (+26 %, ChatGPT 192); false-death audit same 3 day-level mismatches (rescans no-op); missed 0/272 after audit-script fix; no change
+Report: analyses/stillcasting-growth/2026-12-07.md. Fixed bin/stillcasting-missed-death-check.py: it skipped months Wikipedia had moved to "Deaths in <Month> <year>". Open: the production deaths checker reads only the year page too (needs Alex); redesign release decision.
+
 ## 2026-12-05 — growth | GSC 15 impr / 1 click flat; human 219/wk (+13 %); false-death audit 3 day-level mismatches (rescans no-op); missed 0; no change
 Report: analyses/stillcasting-growth/2026-12-05.md. No change: develop carries 9 unreleased homepage-redesign commits, so a release would ship them without Alex's go. SSH to the box hung intermittently. Open: dicken-ashworth date (WD 11-20 vs 11-27), redesign release decision.
 
