@@ -28,6 +28,13 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
+## One page pattern + search log 2026-12-07 (evening) — develop, dev only, not released
+- Every page is built from `frontend/src/components/ui` + `app/ui.css` (Page, PageHeader, StatRow, Section, PersonCard, FilmCard, Pills, rails). Do not add page-specific cards/headers. ~1,300 lines of old CSS removed.
+- One accent: amber = living/interactive, grey/b&w = gone (Alex rejected green). Banner = random 12 of 25 films (`spotlight.py`). Phones: no Explore tiles, short banner.
+- Film walls/actor lists end on full rows (`ui/useColumns.ts`). /born-in films now exclude adult titles.
+- **Search log**: `POST /search/log` → table `search_log` (migration 0032, created on the prod release; no visitor data). Read with `bin/stillcasting-searches.sh [days]`. Nothing is recorded on dev (read-only DB, `SKIP_MIGRATIONS=1`).
+- Dev gotcha: the hourly prune cron can delete a freshly built image; `stillcasting-dev-up.sh` now holds images with placeholder containers.
+
 ## Redesign on every page 2026-12-07 — develop 243e754, dev only, not released
 - Banner: `/homepage/spotlight` + `backend/.../spotlight.py` (6 famous films; living in colour, died in b&w; counts from the title-page helpers).
 - Explore circles replaced by `DiscoverTiles` (last survivor, next big birthday, lost this week, birth-year field). Alex disliked the portrait-collage hero and the circles.

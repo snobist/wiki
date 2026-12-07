@@ -9,7 +9,9 @@ if [ -d $D/.git ]; then cd $D && git fetch -q origin develop && git reset -q --h
 git log --oneline -1
 DBURL=$(docker inspect stillcasting-backend-1 --format '{{range .Config.Env}}{{println .}}{{end}}' | grep ^DATABASE_URL=)
 docker build -q -t stillcasting-dev-backend ./backend >/dev/null
+docker rm -f hold-stillcasting-dev-backend >/dev/null 2>&1 || true; docker create --name hold-stillcasting-dev-backend stillcasting-dev-backend >/dev/null  # an image without a container is fair game for the hourly prune cron
 docker build -q -t stillcasting-dev-frontend --build-arg NEXT_PUBLIC_BACKEND_URL=https://dev.stillcasting.app:8081/api --build-arg NEXT_PUBLIC_GA_ID= ./frontend >/dev/null
+docker rm -f hold-stillcasting-dev-frontend >/dev/null 2>&1 || true; docker create --name hold-stillcasting-dev-frontend stillcasting-dev-frontend >/dev/null  # an image without a container is fair game for the hourly prune cron
 docker rm -f stillcasting-dev-backend stillcasting-dev-frontend stillcasting-dev-nginx >/dev/null 2>&1 || true
 LOG="--log-driver json-file --log-opt max-size=20m --log-opt max-file=2 --restart unless-stopped --network $NET"
 docker inspect stillcasting-dev-redis >/dev/null 2>&1 || docker run -d --name stillcasting-dev-redis $LOG --network-alias dev-redis redis:7-alpine >/dev/null
@@ -36,5 +38,6 @@ for i in $(seq 1 40); do c=$(curl -s -o /dev/null -w %{http_code} https://dev.st
 echo "dev home $c"
 curl -s https://dev.stillcasting.app:8081/api/homepage/remembered-this-year?limit=12 | head -c 600; echo
 curl -s -o /dev/null -w "prod health %{http_code}\n" https://stillcasting.app/api/health
+docker rm -f hold-stillcasting-dev-backend hold-stillcasting-dev-frontend >/dev/null 2>&1 || true
 docker image prune -f >/dev/null; docker builder prune -af >/dev/null 2>&1; sleep 1; df -h /data | tail -1
 docker logs --tail 15 stillcasting-dev-backend 2>&1 | grep -iE "error|readonly|read-only" | head

@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-07 — change | stillcasting: shared page blocks on every page, 25-film banner pool, search log, phone clean-up (develop, dev only)
+- Box tests 388 / worker 18 / jest 80. Open: Alex's review, then release (adds table search_log via migration 0032).
+
 ## 2026-12-07 — change | stillcasting redesign on all pages, new homepage banner + Discover tiles (develop 243e754, dev only)
 - Box tests 384 / jest 70 / build green. New bin/stillcasting-dev-up.sh. Open: Alex's review, then release to prod.
 
