@@ -1,9 +1,12 @@
 # Log
 
-## 2026-12-07 — change | stillcasting dev (not on prod): lists open from anywhere in the row (visitor feedback via Alex)
+## 2026-12-07 — release | stillcasting v1.267.106 live 22:13 UTC: whole list rows clickable (RowLink), portrait frame, /statistics Movies/TV filter causes
+- The GitHub Action deployed it by itself this time (box at the tag ~80 s after the push). 2 × 502 in the switchover second, then clean.
+
+## 2026-12-07 — change | stillcasting: lists open from anywhere in the row (visitor feedback via Alex)
 - `ui/RowLink` wraps cast rows, filmography rows and MediaCard; on touch the text is not selectable, so a tap no longer starts Google's search. Use it for every new list.
 
-## 2026-12-07 — change | stillcasting dev (b408ba2, not on prod): portrait fills its frame; /statistics Movies/TV also filter causes of death
+## 2026-12-07 — change | stillcasting: portrait fills its frame; /statistics Movies/TV also filter causes of death
 - /data audit (76 %, 53 of 74 G), nothing deleted: media volume 36 G = posters w500 15.9, posters w300 7.1, profiles w342 8.5, profiles w185 3.3, wiki photos 1.3, display 0.4. Not referenced by any DB row: 2.0 G. Photos of noindex people that TMDb also has: 2.3 G. Kasm chromium image 2.6 G is probably re-pulled after every hourly prune (log shows the same 2.638 G). MAS prod + staging images 2 G each. Open: Alex's choice.
 
 ## 2026-12-07 — release | stillcasting v1.267.105 live 19:29 UTC: redesign, new search, search log (migration 0032), honesty fixes, death-date rule
