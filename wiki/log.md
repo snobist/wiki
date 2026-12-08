@@ -1,7 +1,7 @@
 # Log
 
 ## 2026-12-08 — change | stillcasting dev (5d8c27e, not on prod): banner pool = IMDb's 100 best-rated films (≥250k votes, ≥5 faces), random 12 per load
-- Rebuild the list about once a year with `bin/stillcasting-banner-films.sh` (paste into `spotlight.py`). Not held by us: 3 Idiots, Dangal, Incendies, The Kashmir Files. Home Alone and Titanic left the pool (not in the top 100).
+- Rebuild the list about once a year with `bin/stillcasting-banner-films.sh` (paste into `spotlight.py`). Not held by us: 3 Idiots, Dangal, Incendies, The Kashmir Files. Titanic and Home Alone are extras (`FAVOURITES` in spotlight.py).
 
 ## 2026-12-07 — release | stillcasting v1.267.107 live 23:05 UTC: banner opens the film from anywhere, every cast column sorts (deployed by the GitHub Action)
 
