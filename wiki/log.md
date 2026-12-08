@@ -1,5 +1,7 @@
 # Log
 
+## 2026-12-08 — change | growth run now reports new searches (runbook 2c, task prompt, `bin/stillcasting-searches.sh after <id>`); first time on 2026-12-09
+
 ## 2026-12-08 — release | stillcasting v1.267.108 live 12:36 UTC: banner pool of 102 films (IMDb top 100 + Titanic, Home Alone), random 12 per load (GitHub Action)
 
 ## 2026-12-08 — change | stillcasting: banner pool = IMDb's 100 best-rated films (≥250k votes, ≥5 faces), random 12 per load
