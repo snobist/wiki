@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-09 — fix | stillcasting: Caren Marsh DOB, social bot card + race fixes
+- DB: persons 98897 (caren-marsh) date_of_birth 1919-04-16 → 1919-04-06 (Wikipedia/Wikidata/LA Times 1949). TMDb still says 04-16 and the scanner copies TMDb on every rescan, so it reverts unless TMDb is corrected or Wikidata DOB is preferred.
+- social/ (develop 5f73682..): cast card features living cast billed below the stars; billing_order 0 (the lead) was dropped from top_billed; age at death on cast rows; cast_total in facts; SQLite results read inside the lock (startup crash). Bot rebuilt by hand from ~/stillcasting/social; not in a tag yet.
+
 ## 2026-12-09 — release | stillcasting v1.267.111: Threads bot live (social/ + Caddy /social/ image route)
 - Built in worktree `~/Documents/Private_Projects/stillcasting-social` (branch feature/threads-social), tested on the box in dry run, then fast-forwarded develop+main and tagged. Caddy recreated by the deploy (new /srv/social mount); site, /api/health and image URL checked 200, other /social/ paths 404.
 - Bot container `stillsocial` started by hand (separate compose project). Details on [[stillcasting-index]]. Open: first real post is Alex's tap.
