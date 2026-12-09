@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-09 — release | stillcasting v1.267.110 live 11:54 UTC: Caddy 403s the single scraping address 74.38.13.14 (Alex: "block it if it's anonymous and really a bot")
+- Checked first: one Frontier home-broadband address (West Virginia), ~95 req/min, plain Chrome/152 UA, no robots.txt / static / API, follows links from title pages. Blocked as /32 only; the /16 is ordinary broadband. It had already stopped at ~08:56 UTC, so the block is untested against it. Caddyfile-only release, checked with `caddy validate` in the running container (no full test round). 167 × 502 in the switchover (11:53–11:54).
+
 ## 2026-12-09 — growth | stillcasting run 34: v1.267.109 live 10:05 UTC, `/favicon.ico` exists (was 404); GSC 34 impr / 2 clicks, human 481/wk, organic+AI flat 284
 - False-death audit: 6 day-level mismatches, kevin-godley fixed by rescan (12-05 → 12-06), 5 unchanged; missed 0 of 278. Searches: 25 since the log began (20 opened, 1 not found: Ayşe Vural), last_log_id 25.
 - Open: single-IP scraper 74.38/16 at 4.4k req/h (Caddy block = Alex's call). Favicon generator: `bin/stillcasting-favicon.py`.

@@ -28,6 +28,8 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
+## Release 2026-12-09 — v1.267.110: Caddy blocks one scraping address, 74.38.13.14/32 (`@scraper_frontier`; home broadband, may be reassigned — remove if a real visitor turns up).
+
 ## Release 2026-12-09 — v1.267.109: `/favicon.ico` (app/favicon.ico, 16/32/48 px; rebuild with `bin/stillcasting-favicon.py`). Growth run.
 
 ## Release 2026-12-08 — v1.267.108: banner pool = IMDb top 100 + favourites (`spotlight.py`; rebuild with `bin/stillcasting-banner-films.sh`).

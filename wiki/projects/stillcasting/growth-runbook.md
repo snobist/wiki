@@ -105,7 +105,7 @@ More gotchas (2026-11-09): Caddy's json-file log is 3 × 50 MB, which under a cr
 
 More gotchas (2026-11-04): `cleanup` must remove the test containers with `docker rm -fv` (plain `-f` left ~60 anonymous postgres volumes, 1.2 G, until 11-04); if the tag push doesn't reach the box within ~10 min (GitHub SSH flaky / Action not firing), the workflow's script can be run by hand on the box (fetch tags, reset --hard tag, `docker compose up -d --build --remove-orphans`, caddy stop/up) — only when Alex asked for the deploy.
 
-More gotchas (2026-10-19): run the harness ssh with `-o ServerAliveInterval=20 -o ServerAliveCountMax=30` (an idle pytest phase dropped the connection once); full `npx jest` is green since v1.267.55 (run all suites, not a subset); Caddy is restarted not recreated by the deploy, so check `State.StartedAt`; scraper ranges blocked at Caddy: 202.46/16, 43.172/16, 43.173/16; GA4 human filter uses avg duration < 1 s (bots show 0.0x s).
+More gotchas (2026-10-19): run the harness ssh with `-o ServerAliveInterval=20 -o ServerAliveCountMax=30` (an idle pytest phase dropped the connection once); full `npx jest` is green since v1.267.55 (run all suites, not a subset); Caddy is restarted not recreated by the deploy, so check `State.StartedAt`; scraper ranges blocked at Caddy: 202.46/16, 43.172/16, 43.173/16 (+ single address 74.38.13.14 since 2026-12-09); GA4 human filter uses avg duration < 1 s (bots show 0.0x s).
 
 More gotchas (2026-10-15): nothing after the image name in `docker run … postgres:16-alpine` (it becomes the postgres command → DB never starts, all tests error);
 pre-pull images with `docker pull -q` so pull noise doesn't push the pytest summary out of `tail`; the deploy Action does `git reset --hard <tag>` ~3 min before
