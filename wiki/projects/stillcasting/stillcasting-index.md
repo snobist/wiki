@@ -32,6 +32,12 @@ Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environme
 
 ## Release 2026-12-09 — v1.267.109: `/favicon.ico` (app/favicon.ico, 16/32/48 px; rebuild with `bin/stillcasting-favicon.py`). Growth run.
 
+## Release 2026-12-09 — v1.267.111: Threads bot live (`social/`, container `stillsocial`, own compose project in `~/stillcasting/social`)
+- Drafts Threads posts for @snobist from site data; talks to Alex via Telegram @stillcasting_bot (answers only `SOCIAL_TELEGRAM_CHAT_ID`); posts ONLY after Alex taps Post (now or 02:00). Morning ideas 09:00 (news: TMDb trending/now playing + Variety/Deadline/THR headlines; dates: milestone birthdays, Wikipedia births, film anniversaries; site: careers, last survivors, oldest). Alex's own ideas and edits in plain text; "save … for <date>" queue.
+- Facts only from the site API (`facts.py`); every number in a draft must appear in the fact pack (`writer.check_numbers`), else one rewrite, then a ⚠️. Deaths < 48 h are not drafted. Nobody repeated within 90 days (`used` table). Model claude-opus-5-5 with server-side refusal fallback.
+- Cards drawn with Pillow (1080×1350: career / portrait / cast), saved to `social/data/public`, served by Caddy at `stillcasting.app/social/*.jpg` (only .jpg, noindex; the Threads API needs a public image URL). State in `social/data/social.db`.
+- Redeploy the bot: `cd ~/stillcasting/social && docker compose up -d --build` (the tag deploy does not touch it). Test mode: `SOCIAL_DRY_RUN=1`. Threads token auto-refreshes weekly (stored in social.db; .env value is the fallback).
+
 ## Release 2026-12-08 — v1.267.108: banner pool = IMDb top 100 + favourites (`spotlight.py`; rebuild with `bin/stillcasting-banner-films.sh`).
 
 ## Release 2026-12-07 — v1.267.107: banner film link covers the slide; sortable cast columns (`lib/castSort.ts` and `_SORT_COLUMNS` in routers/titles.py must match).

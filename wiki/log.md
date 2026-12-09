@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-09 — release | stillcasting v1.267.111: Threads bot live (social/ + Caddy /social/ image route)
+- Built in worktree `~/Documents/Private_Projects/stillcasting-social` (branch feature/threads-social), tested on the box in dry run, then fast-forwarded develop+main and tagged. Caddy recreated by the deploy (new /srv/social mount); site, /api/health and image URL checked 200, other /social/ paths 404.
+- Bot container `stillsocial` started by hand (separate compose project). Details on [[stillcasting-index]]. Open: first real post is Alex's tap.
+
 ## 2026-12-09 — setup | stillcasting Threads posting: Meta app + tester + token, Telegram bot, Claude key on the box
 - Meta app StillCasting: Threads use case with basic/publish/replies/insights; @snobist accepted as Threads Tester; long-lived token valid to 2027-02-07.
 - Creds in `/home/ubuntu/stillcasting/.env` (now chmod 600, also .env.bak*/.env.staging); pointers in [[access]]. Bot @stillcasting_bot getMe ok.
