@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-09 — setup | stillcasting Threads posting: Meta app + tester + token, Telegram bot, Claude key on the box
+- Meta app StillCasting: Threads use case with basic/publish/replies/insights; @snobist accepted as Threads Tester; long-lived token valid to 2027-02-07.
+- Creds in `/home/ubuntu/stillcasting/.env` (now chmod 600, also .env.bak*/.env.staging); pointers in [[access]]. Bot @stillcasting_bot getMe ok.
+- Plan: daily drafts (news + date + site ideas) → Telegram chat with Alex (own ideas, edit by chat) → approve → Threads post + link reply. First draft: Jeff Bridges 75-year career card (`social-drafts/` in the OneDrive stillcasting folder).
+
 ## 2026-12-09 — release | stillcasting v1.267.110 live 11:54 UTC: Caddy 403s the single scraping address 74.38.13.14 (Alex: "block it if it's anonymous and really a bot")
 - Checked first: one Frontier home-broadband address (West Virginia), ~95 req/min, plain Chrome/152 UA, no robots.txt / static / API, follows links from title pages. Blocked as /32 only; the /16 is ordinary broadband. It had already stopped at ~08:56 UTC, so the block is untested against it. Caddyfile-only release, checked with `caddy validate` in the running container (no full test round). 167 × 502 in the switchover (11:53–11:54).
 
