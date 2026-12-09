@@ -28,6 +28,8 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
+## Release 2026-12-09 — v1.267.109: `/favicon.ico` (app/favicon.ico, 16/32/48 px; rebuild with `bin/stillcasting-favicon.py`). Growth run.
+
 ## Release 2026-12-08 — v1.267.108: banner pool = IMDb top 100 + favourites (`spotlight.py`; rebuild with `bin/stillcasting-banner-films.sh`).
 
 ## Release 2026-12-07 — v1.267.107: banner film link covers the slide; sortable cast columns (`lib/castSort.ts` and `_SORT_COLUMNS` in routers/titles.py must match).

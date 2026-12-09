@@ -99,6 +99,8 @@ Harness gotchas (2026-10-12): the backend tests import `stillcasting_worker`, so
 in `python:3.11-slim` (else every test errors at setup); containers write root-owned files, so `cleanup` must delete the clone via
 `docker run --rm -v /home/ubuntu:/h python:3.11-slim rm -rf /h/predeploy-test` before removing the images; wait on `pg_isready`, not a fixed sleep.
 
+More gotchas (2026-12-09): run the wiki's Google scripts with `/usr/bin/python3` (the default `python3` has no google-auth); never name a scratch script `inspect.py` (it shadows the stdlib module and google-auth fails to import); the URL Inspection API times out now and then, so retry each URL; the harness in step 4 already exists on the box as `~/.dev-round/predeploy.sh` — start it with `nohup … &` and poll for `BUILD_RC` (do not use `round.sh`, which also redeploys dev).
+
 More gotchas (2026-11-09): Caddy's json-file log is 3 × 50 MB, which under a crawler burst holds only ~1–2 h — check the first `"ts"` before calling anything a "24 h" count; nginx's own log reaches further back for 502/worker_connections. The box checkout is `/home/ubuntu/stillcasting`.
 
 More gotchas (2026-11-04): `cleanup` must remove the test containers with `docker rm -fv` (plain `-f` left ~60 anonymous postgres volumes, 1.2 G, until 11-04); if the tag push doesn't reach the box within ~10 min (GitHub SSH flaky / Action not firing), the workflow's script can be run by hand on the box (fetch tags, reset --hard tag, `docker compose up -d --build --remove-orphans`, caddy stop/up) — only when Alex asked for the deploy.

@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-09 — growth | stillcasting run 34: v1.267.109 live 10:05 UTC, `/favicon.ico` exists (was 404); GSC 34 impr / 2 clicks, human 481/wk, organic+AI flat 284
+- False-death audit: 6 day-level mismatches, kevin-godley fixed by rescan (12-05 → 12-06), 5 unchanged; missed 0 of 278. Searches: 25 since the log began (20 opened, 1 not found: Ayşe Vural), last_log_id 25.
+- Open: single-IP scraper 74.38/16 at 4.4k req/h (Caddy block = Alex's call). Favicon generator: `bin/stillcasting-favicon.py`.
+
 ## 2026-12-08 — change | growth run now reports new searches (runbook 2c, task prompt, `bin/stillcasting-searches.sh after <id>`); first time on 2026-12-09
 
 ## 2026-12-08 — release | stillcasting v1.267.108 live 12:36 UTC: banner pool of 102 films (IMDb top 100 + Titanic, Home Alone), random 12 per load (GitHub Action)
