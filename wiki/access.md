@@ -22,7 +22,7 @@ re-verification on the current Mac (`alexgrtsenko`). Status column says what is 
 | IBKR | Client Portal API (planned for MAS) | IBKR login | not stored | see [[investing]] |
 | OpenRouter, Telegram bot, Langfuse (MAS) | `.env` on the OCI box | API keys | `.env` in the MAS deploy dir on the box (never copied here) | see [[infra-deploys]] |
 | Threads API (StillCasting Meta app `2369836840444549`, Threads app ID `2241408060085267`) | `graph.threads.net/v1.0` from the OCI box; app settings at developers.facebook.com (Alex's FB login, Chrome) | long-lived user token for Threads tester @snobist (id 40435045379477309); scopes basic, content_publish, manage_replies, manage_insights, read_replies | `THREADS_APP_ID`, `THREADS_APP_SECRET`, `THREADS_TOKEN` in `/home/ubuntu/stillcasting/.env` (600) | verified 2026-12-09; token expires 2027-02-07 (refresh via `th_refresh_token`); 250 posts/24 h |
-| Telegram bot @stillcasting_bot (Threads post approval; separate from MAS bot) | Bot API from the OCI box | bot token | `SOCIAL_TELEGRAM_TOKEN` in `/home/ubuntu/stillcasting/.env` | getMe ok 2026-12-09; Alex's chat id not captured yet (needs /start) |
+| Telegram bot @stillcasting_bot (Threads post approval; separate from MAS bot) | Bot API from the OCI box | bot token | `SOCIAL_TELEGRAM_TOKEN` in `/home/ubuntu/stillcasting/.env` | getMe ok 2026-12-09; Alex's chat id in `SOCIAL_TELEGRAM_CHAT_ID` (bot answers only that id) |
 | Anthropic API (stillcasting social drafts) | `api.anthropic.com` from the OCI box | API key | `ANTHROPIC_API_KEY` in `/home/ubuntu/stillcasting/.env` | verified 2026-12-09 (models list) |
 | Anthropic / Claude | Cowork desktop app, Claude Code | account | n/a | — |
 
