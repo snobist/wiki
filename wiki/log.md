@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-10 — change | stillcasting social bot: topic tags, /stats, Wikipedia bios, Alex voice rules
+- Writer picks one Threads topic_tag per draft (verified: API accepts topic_tag on IMAGE containers); Alex overrides with "topic: X". /stats = followers + views/likes/replies/reposts per post (threads_manage_insights). Follower demographics need ≥100 followers (55 on 2026-12-10).
+- Person facts carry the Wikipedia lead section (via Wikidata sitelink). Voice: "gone" over "died", no big ratios, pasted full text kept verbatim, voice-typo tolerant.
+- On develop, bot rebuilt by hand on the box; not in a tag yet.
+
 ## 2026-12-09 — fix | stillcasting: Caren Marsh DOB, social bot card + race fixes
 - DB: persons 98897 (caren-marsh) date_of_birth 1919-04-16 → 1919-04-06 (Wikipedia/Wikidata/LA Times 1949). TMDb still says 04-16 and the scanner copies TMDb on every rescan, so it reverts unless TMDb is corrected or Wikidata DOB is preferred.
 - social/ (develop 5f73682..): cast card features living cast billed below the stars; billing_order 0 (the lead) was dropped from top_billed; age at death on cast rows; cast_total in facts; SQLite results read inside the lock (startup crash). Bot rebuilt by hand from ~/stillcasting/social; not in a tag yet.
