@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-10 — change | stillcasting social bot: posting slots in New York time
+- Buttons: Post now / 09:00 New York / 20:00 New York (config SOCIAL_POST_SLOTS, SOCIAL_POST_TZ=America/New_York; DST-safe, checked across the March gap). Old "night" buttons map to 20:00 NY. On develop, bot rebuilt by hand.
+
 ## 2026-12-10 — change | stillcasting social bot: follow line + niche
 - Every link reply ends with a rotating "Follow me…" line (config.FOLLOW_LINES, appended by the bot, not the writer). Niche set in prompts: classic films (pre-1990) and their surviving actors; morning picks ≥3 of 4 in niche. On develop, bot rebuilt by hand.
 
