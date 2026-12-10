@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-10 — change | stillcasting social bot: follow line + niche
+- Every link reply ends with a rotating "Follow me…" line (config.FOLLOW_LINES, appended by the bot, not the writer). Niche set in prompts: classic films (pre-1990) and their surviving actors; morning picks ≥3 of 4 in niche. On develop, bot rebuilt by hand.
+
 ## 2026-12-10 — change | stillcasting social bot: topic tags, /stats, Wikipedia bios, Alex voice rules
 - Writer picks one Threads topic_tag per draft (verified: API accepts topic_tag on IMAGE containers); Alex overrides with "topic: X". /stats = followers + views/likes/replies/reposts per post (threads_manage_insights). Follower demographics need ≥100 followers (55 on 2026-12-10).
 - Person facts carry the Wikipedia lead section (via Wikidata sitelink). Voice: "gone" over "died", no big ratios, pasted full text kept verbatim, voice-typo tolerant.
