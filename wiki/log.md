@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-10 — update | stillcasting GA report + Threads UTM
+GA4 Exploration "StillCasting: real visitors at a glance" (4 tabs: sources, daily trend, landing pages, countries/bots), sorted by engaged sessions; ~96% of sessions are China/Singapore desktop bots (Direct). Bot reply links now carry utm_source=threads&utm_medium=social&utm_campaign=post-<id>. On develop + live, not tagged.
+
 ## 2026-12-10 — change | stillcasting dev runs branch `feature/candle` (92bd75f); candle seen working in a browser
 - Dev is on the read-only prod DB, so counts there live in dev Redis (`CANDLES_IN_REDIS=1`, hash `candle:counts`); prod will use `person_candles`. Deployed with a copy of the dev-up script pointed at the branch; the next normal dev-up puts dev back on develop.
 - Dev's nginx passes Caddy's address as the client IP, so on dev every visitor counts as one address. Box tests: backend 448, worker 18, jest 100, build OK. Still not on develop or prod.
