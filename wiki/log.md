@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-10 — update | stillcasting Threads bot: edit scheduled drafts
+Chat edits now apply to a scheduled draft (store.open_draft(include_scheduled=True)); it keeps status and post_at, and the caption shows the post time. New drafts still replace only status 'draft'. On develop + live in stillsocial, not tagged.
+
 ## 2026-12-10 — change | stillcasting social bot: posting slots in New York time
 - Buttons: Post now / 09:00 New York / 20:00 New York (config SOCIAL_POST_SLOTS, SOCIAL_POST_TZ=America/New_York; DST-safe, checked across the March gap). Old "night" buttons map to 20:00 NY. On develop, bot rebuilt by hand.
 
