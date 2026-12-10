@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-10 — change | stillcasting candle, third round with Alex: tiny, frameless, clickable everywhere (branch `feature/candle` 4d48958, on dev)
+- Alex: votive-type candle (not a drop), tinier, see-through backing on photos, top right corner of list cards, a click on any candle counts. `GET /candles?ids=` now returns {count, lit, token} per person, so lists light candles without opening the page; one `Candle` component with `place` photo / corner / inline.
+- Box tests 448 / 18 / jest 99, build OK. Not on develop or prod.
+
 ## 2026-12-10 — change | stillcasting candle redesigned after Alex's review: small pill in the top right corner of the photo (branch `feature/candle` fb7fc04, on dev)
 - Alex rejected the first version (large candle with text under the name). Now: pill with candle + number on the person photo (click lights it), and the same pill, not clickable, on the homepage "Remembered" cards (`PosterCard candleId`). Texts live in the tooltip / aria-label. Box tests 448 / 18 / jest 101, build OK. Not on develop or prod.
 
