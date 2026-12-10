@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-10 — update | stillcasting Threads bot: memory prompt + full filmography
+Each new draft is followed by "💭 Any memory of X?" unless Alex's words already have one; a memory routes as an edit and the writer builds a split post (memory + 'guess who' in part 1, answer in part 2). Filmography in fact packs: cap 320, uncredited/archive dropped first (was first 160 only, lost post-1960 roles). Rooney #5 rewritten on Alex's 2008 memory, open draft. On develop + live, not tagged.
+
 ## 2026-12-10 — update | stillcasting Threads bot: two-part posts
 Drafts have optional part2 ("split it in two"): hook ≤200 chars with image, part 2 as a reply, link+follow reply under part 2. Captions >1024 chars go as a text message. Rooney #5 split, scheduled 15:00 Warsaw. On develop + live, not tagged; first real split post not yet seen.
 
