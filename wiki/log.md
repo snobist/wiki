@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-10 — update | Threads bot: quieter image brand
+Post images no longer have the StillCasting header or the stillcasting.app footer bar; a small grey mark sits in the bottom-right corner (card.frame). On develop, deployed to stillsocial.
+
 ## 2026-12-10 — change | stillcasting candle, third round with Alex: tiny, frameless, clickable everywhere (branch `feature/candle` 4d48958, on dev)
 - Alex: votive-type candle (not a drop), tinier, see-through backing on photos, top right corner of list cards, a click on any candle counts. `GET /candles?ids=` now returns {count, lit, token} per person, so lists light candles without opening the page; one `Candle` component with `place` photo / corner / inline.
 - Box tests 448 / 18 / jest 99, build OK. Not on develop or prod.
