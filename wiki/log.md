@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-10 — change | stillcasting: candles for deceased actors, branch `feature/candle` (80bf5e1), NOT on develop or prod — waits for Alex's go
+- Alex's choices: limit by IP hash AND browser id (either blocks), all-time count, once per actor per 24 h, on the person page + cast rows + person cards, no consent notice, click + signed token, confirmed deceased only, stays lit, no undo.
+- Box tests on the branch: backend 447, worker 18, jest 100, build OK. Never seen in a browser (dev runs on the read-only prod DB, so a branch with a migration cannot start there).
+- Kept off develop on purpose: growth runs and other sessions release develop as it is.
+
 ## 2026-12-10 — update | stillcasting Threads bot: memory prompt + full filmography
 Each new draft is followed by "💭 Any memory of X?" unless Alex's words already have one; a memory routes as an edit and the writer builds a split post (memory + 'guess who' in part 1, answer in part 2). Filmography in fact packs: cap 320, uncredited/archive dropped first (was first 160 only, lost post-1960 roles). Rooney #5 rewritten on Alex's 2008 memory, open draft. On develop + live, not tagged.
 

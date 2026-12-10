@@ -28,6 +28,13 @@ Built in ~3 weeks, spec-driven / vertical slices, with Claude Code. GSC domain p
 
 Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environment]], [[access]].
 
+## Candles 2026-12-10 — branch `feature/candle`, not released
+- Table `person_candles` (migration 0033: person_id, count, last_lit_at; no visitor data). Router `routers/candles.py`: `GET /candles/{id}` (count, lit, token), `POST /candles/{id}`, `GET /candles?ids=` for lists.
+- One candle per visitor per actor per 24 h. Visitor = IP or the browser's random id (`localStorage sc_candle_id`, created on the first click); both only as keyed hashes in Redis (`candle:lit:*`, 24 h). Token: signed, bound to person + IP, single use, at least 2 s old. 30 candles/hour per address. Redis down = no candles (503).
+- Only `status = deceased`. A reverted death hides the candle and keeps the number.
+- Frontend: `components/Candle.tsx` (`Candle` on the person page, `CandleBadge` in cast rows and `PersonCard` via its `id` prop), `lib/candles.ts` (badges of one page leave as one request). Privacy page has the sentence about it.
+- To release: merge into develop, test round, tag. The migration runs on backend start.
+
 ## Release 2026-12-09 — v1.267.110: Caddy blocks one scraping address, 74.38.13.14/32 (`@scraper_frontier`; home broadband, may be reassigned — remove if a real visitor turns up).
 
 ## Release 2026-12-09 — v1.267.109: `/favicon.ico` (app/favicon.ico, 16/32/48 px; rebuild with `bin/stillcasting-favicon.py`). Growth run.
