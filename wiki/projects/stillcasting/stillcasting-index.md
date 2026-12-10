@@ -33,6 +33,7 @@ Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environme
 - One candle per visitor per actor per 24 h. Visitor = IP or the browser's random id (`localStorage sc_candle_id`, created on the first click); both only as keyed hashes in Redis (`candle:lit:*`, 24 h). Token: signed, bound to person + IP, single use, at least 2 s old. 30 candles/hour per address. Redis down = no candles (503).
 - Only `status = deceased`. A reverted death hides the candle and keeps the number.
 - Frontend: `components/Candle.tsx` (`Candle` on the person page, `CandleBadge` in cast rows and `PersonCard` via its `id` prop), `lib/candles.ts` (badges of one page leave as one request). Privacy page has the sentence about it.
+- Dev: `CANDLES_IN_REDIS=1` keeps the counts in dev Redis (the dev DB session is read-only); add `-e CANDLES_IN_REDIS=1` to the dev backend in `bin/stillcasting-dev-up.sh` once this is on develop.
 - To release: merge into develop, test round, tag. The migration runs on backend start.
 
 ## Release 2026-12-09 — v1.267.110: Caddy blocks one scraping address, 74.38.13.14/32 (`@scraper_frontier`; home broadband, may be reassigned — remove if a real visitor turns up).
