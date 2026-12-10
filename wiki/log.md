@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-10 — update | stillcasting Threads bot: two-part posts
+Drafts have optional part2 ("split it in two"): hook ≤200 chars with image, part 2 as a reply, link+follow reply under part 2. Captions >1024 chars go as a text message. Rooney #5 split, scheduled 15:00 Warsaw. On develop + live, not tagged; first real split post not yet seen.
+
 ## 2026-12-10 — update | stillcasting Threads bot: edit scheduled drafts
 Chat edits now apply to a scheduled draft (store.open_draft(include_scheduled=True)); it keeps status and post_at, and the caption shows the post time. New drafts still replace only status 'draft'. On develop + live in stillsocial, not tagged.
 
