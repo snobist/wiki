@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-10 — change | stillcasting candle redesigned after Alex's review: small pill in the top right corner of the photo (branch `feature/candle` fb7fc04, on dev)
+- Alex rejected the first version (large candle with text under the name). Now: pill with candle + number on the person photo (click lights it), and the same pill, not clickable, on the homepage "Remembered" cards (`PosterCard candleId`). Texts live in the tooltip / aria-label. Box tests 448 / 18 / jest 101, build OK. Not on develop or prod.
+
 ## 2026-12-10 — update | stillcasting GA report + Threads UTM
 GA4 Exploration "StillCasting: real visitors at a glance" (4 tabs: sources, daily trend, landing pages, countries/bots), sorted by engaged sessions; ~96% of sessions are China/Singapore desktop bots (Direct). Bot reply links now carry utm_source=threads&utm_medium=social&utm_campaign=post-<id>. On develop + live, not tagged.
 
