@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-11 — fix | Threads bot: custom posting times
+'Reschedule it to 18-00 NY time' went to the writer as an edit (rewrote the text, time unchanged). bot.parse_when now catches schedule/post/move + a time (NY default, 'my time' = Warsaw) before routing. Draft #8 Vera Miles set to 18:00 NY Dec 11.
+
 ## 2026-12-11 — update | Threads bot: image follows the subject, gallery layout
 Person post → 'gallery' (photo left, 3-5 films right with year · role; writer fills `gallery` with filmography lines, validated), 'career' only for first-to-latest span stories, 'portrait' only on request. Film post → always 'cast'. card.render enforces it from packs[0].
 
