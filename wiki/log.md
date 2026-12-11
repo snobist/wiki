@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-11 — fix | Threads bot: repeat filter covers people inside film topics
+Rita Moreno came back as 'Singin' in the Rain last survivor' (title subject). Now last-survivor candidates check the survivor too, and publish marks every person named in the post plus film packs as used (bot.featured), 90 days. Backfilled posts #2-#6.
+
 ## 2026-12-11 — growth | stillcasting run 35: no change
 GSC 36 impressions / 3 clicks (7 d), three person pages got a first impression on 12-08; inspection 1 · 11 · 7 unchanged. Human sessions 538 (+13 %), organic + AI 302 (+6 %).
 False-death audit: 63 OK, 6 day-level Wikidata mismatches (same six, rescans no-op); missed deaths 0 of 300. Searches: 12 new (log id 37), "marry pop" missed Mary Poppins.
