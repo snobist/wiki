@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-11 — update | Threads bot: comments CLI, bigger images
+New `python -m stillsocial.comments list|reply|hide` in stillsocial, run by hand on Alex's request only (no schedule). Reading conversations works with the current token; hide (threads_manage_replies) untested. Card images: career drops the panel, bigger posters/photo; portrait photo 760x900.
+
 ## 2026-12-11 — release | stillcasting v1.267.114: candles live
 - Alex approved the tall slim candle. `feature/candle` merged into develop (6a17e25), box tests 448 / 18 / jest 101, build OK, tagged, deployed. Migration 0033 ran (`person_candles`). Live checks: `GET /api/candles/{id}` 200 for a confirmed death, 404 for a living actor, bad token POST 403; candle shows on the homepage Remembered cards, list cards, cast rows and the person photo; no console errors. First real candle: Michael Caine, 09:32 UTC (not lit by Claude; no test candle was lit on prod).
 - `bin/stillcasting-dev-up.sh` now passes `-e CANDLES_IN_REDIS=1` to the dev backend (dev DB session is read-only, counts live in dev Redis). Branch `feature/candle` kept on origin.
