@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-11 — release | stillcasting v1.267.114: candles live
+- Alex approved the tall slim candle. `feature/candle` merged into develop (6a17e25), box tests 448 / 18 / jest 101, build OK, tagged, deployed. Migration 0033 ran (`person_candles`). Live checks: `GET /api/candles/{id}` 200 for a confirmed death, 404 for a living actor, bad token POST 403; candle shows on the homepage Remembered cards, list cards, cast rows and the person photo; no console errors. First real candle: Michael Caine, 09:32 UTC (not lit by Claude; no test candle was lit on prod).
+- `bin/stillcasting-dev-up.sh` now passes `-e CANDLES_IN_REDIS=1` to the dev backend (dev DB session is read-only, counts live in dev Redis). Branch `feature/candle` kept on origin.
+
 ## 2026-12-11 — fix | stillcasting v1.267.113: a tall photo no longer stretches its card row
 - Alex saw one taller row on `/recently-deceased` (wide window). Cause: `.ui-card-media` had `height: auto`, so a tall narrow photo (Ursula Hinrichs, 104×251) set its card's height and the grid stretched the row. Old bug, not the candle. Now the photo is absolutely placed and fills the card (`.ui-card-media + .ui-card-body { margin-left: 76px }`); cards are 114 px (were 116). Test `card-photo-height.test.ts`.
 - Box tests 432 / 18 / jest 95, build OK. The 12 `social:` commits that were on develop went into the tag too; the bot already ran that code (server `social/` matched develop).

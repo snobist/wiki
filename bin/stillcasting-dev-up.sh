@@ -17,7 +17,7 @@ LOG="--log-driver json-file --log-opt max-size=20m --log-opt max-file=2 --restar
 docker inspect stillcasting-dev-redis >/dev/null 2>&1 || docker run -d --name stillcasting-dev-redis $LOG --network-alias dev-redis redis:7-alpine >/dev/null
 docker run -d --name stillcasting-dev-backend $LOG --env-file /home/ubuntu/stillcasting/.env \
   -e "$DBURL" -e "PGOPTIONS=-c default_transaction_read_only=on" \
-  -e REDIS_URL=redis://dev-redis:6379/0 -e MEDIA_ROOT=/app/media -e SKIP_MIGRATIONS=1 \
+  -e CANDLES_IN_REDIS=1 -e REDIS_URL=redis://dev-redis:6379/0 -e MEDIA_ROOT=/app/media -e SKIP_MIGRATIONS=1 \
   -v stillcasting_media_data:/app/media:ro stillcasting-dev-backend >/dev/null
 docker run -d --name stillcasting-dev-frontend $LOG --env-file /home/ubuntu/stillcasting/.env \
   -e BACKEND_URL=http://stillcasting-dev-backend:8000 stillcasting-dev-frontend >/dev/null
