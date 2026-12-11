@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-11 — growth | stillcasting run 35: no change
+GSC 36 impressions / 3 clicks (7 d), three person pages got a first impression on 12-08; inspection 1 · 11 · 7 unchanged. Human sessions 538 (+13 %), organic + AI 302 (+6 %).
+False-death audit: 63 OK, 6 day-level Wikidata mismatches (same six, rescans no-op); missed deaths 0 of 300. Searches: 12 new (log id 37), "marry pop" missed Mary Poppins.
+No change: nothing actionable on the allowed list; another session released v1.267.113/.114 the same morning. Report: `analyses/stillcasting-growth/2026-12-11.md`.
+
 ## 2026-12-11 — update | Threads bot: comments CLI, bigger images
 New `python -m stillsocial.comments list|reply|hide` in stillsocial, run by hand on Alex's request only (no schedule). Reading conversations works with the current token; hide (threads_manage_replies) untested. Card images: career drops the panel, bigger posters/photo; portrait photo 760x900.
 

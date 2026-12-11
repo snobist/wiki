@@ -47,6 +47,7 @@ Catalog of every page. One line each. Update on every ingest. (Wiki root: `~/Doc
 
 ## Analyses
 - `analyses/stillcasting-growth/` — dated reports from the scheduled growth run (from 2026-10-06).
+  - `stillcasting-growth/2026-12-11.md` — GSC 36 impr / 3 clicks, three person pages got a first impression (12-08); human 538/wk (+13 %, organic+AI 302, +6 %); audit same 6 day-level mismatches (rescans no-op); missed 0 of 300; 12 searches (last_log_id 37, "marry pop" missed Mary Poppins); no change.
   - `stillcasting-growth/2026-12-09.md` — GSC 34 impr / 2 clicks (`/` only); human 481/wk (+16 %, organic+AI flat at 284); audit 6 day-level mismatches (1 fixed by rescan); missed 0; first search-log section (25 searches, last_log_id 25); shipped `/favicon.ico` in v1.267.109.
   - `stillcasting-growth/2026-12-07.md` — GSC 27 impr / 1 click (`/` only, re-crawled 12-06); real human 277/wk (+26 %, ChatGPT 192); audit same 3 day-level mismatches (rescans no-op); missed 0 after fixing the audit script's month blind spot; prod checker shares it, needs Alex; no change.
   - `stillcasting-growth/2026-12-05.md` — GSC 15 impr / 1 click (`/` only); real human 219/wk (+13 %, AI 141); audit 3 day-level mismatches (rescans no-op, needs Alex); missed 0; no change (develop holds unreleased homepage redesign).
