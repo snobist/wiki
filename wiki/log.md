@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-11 — update | Threads bot: image follows the subject, gallery layout
+Person post → 'gallery' (photo left, 3-5 films right with year · role; writer fills `gallery` with filmography lines, validated), 'career' only for first-to-latest span stories, 'portrait' only on request. Film post → always 'cast'. card.render enforces it from packs[0].
+
 ## 2026-12-11 — fix | Threads bot: repeat filter covers people inside film topics
 Rita Moreno came back as 'Singin' in the Rain last survivor' (title subject). Now last-survivor candidates check the survivor too; publish marks only the main subject, plus a film post's named living survivors, as used (bot.featured), 90 days. Side mentions (co-stars) stay free, per Alex. Backfilled posts #2-#6.
 
