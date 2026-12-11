@@ -32,10 +32,12 @@ Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environme
 - Table `person_candles` (migration 0033: person_id, count, last_lit_at; no visitor data). Router `routers/candles.py`: `GET /candles/{id}` (count, lit, token), `POST /candles/{id}`, `GET /candles?ids=` for lists.
 - One candle per visitor per actor per 24 h. Visitor = IP or the browser's random id (`localStorage sc_candle_id`, created on the first click); both only as keyed hashes in Redis (`candle:lit:*`, 24 h). Token: signed, bound to person + IP, single use, at least 2 s old. 30 candles/hour per address. Redis down = no candles (503).
 - Only `status = deceased`. A reverted death hides the candle and keeps the number.
-- Look (Alex, 2026-12-10, three rounds): tiny votive candle (not a drop) + number, no frame; top right corner of a photo (faint see-through backing) or of a list card, inline in cast rows; grey until someone lights one; a click anywhere lights it. One component `Candle` with `place` photo / corner / inline (`PersonCard id`, `PosterCard candleId`). He rejected a large candle with text and a bordered pill.
+- Look (Alex, 2026-12-10, three rounds): tiny tall slim candle (not a drop, not a short votive: "not recognizable") + number, no frame; top right corner of a photo (faint see-through backing) or of a list card, inline in cast rows; grey until someone lights one; a click anywhere lights it. One component `Candle` with `place` photo / corner / inline (`PersonCard id`, `PosterCard candleId`). He rejected a large candle with text and a bordered pill.
 - Frontend: `components/Candle.tsx` (`Candle` on the person page, `CandleBadge` in cast rows and `PersonCard` via its `id` prop), `lib/candles.ts` (badges of one page leave as one request). Privacy page has the sentence about it.
 - Dev: `CANDLES_IN_REDIS=1` keeps the counts in dev Redis (the dev DB session is read-only); add `-e CANDLES_IN_REDIS=1` to the dev backend in `bin/stillcasting-dev-up.sh` once this is on develop.
 - To release: merge into develop, test round, tag. The migration runs on backend start.
+
+## Release 2026-12-11 — v1.267.113: list cards keep one height (photo fills the card, `.ui-card-media` absolute; a tall photo used to stretch its row). Also carries the Threads-bot commits of 12-10, already running.
 
 ## Release 2026-12-09 — v1.267.110: Caddy blocks one scraping address, 74.38.13.14/32 (`@scraper_frontier`; home broadband, may be reassigned — remove if a real visitor turns up).
 

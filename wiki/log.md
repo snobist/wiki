@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-11 — fix | stillcasting v1.267.113: a tall photo no longer stretches its card row
+- Alex saw one taller row on `/recently-deceased` (wide window). Cause: `.ui-card-media` had `height: auto`, so a tall narrow photo (Ursula Hinrichs, 104×251) set its card's height and the grid stretched the row. Old bug, not the candle. Now the photo is absolutely placed and fills the card (`.ui-card-media + .ui-card-body { margin-left: 76px }`); cards are 114 px (were 116). Test `card-photo-height.test.ts`.
+- Box tests 432 / 18 / jest 95, build OK. The 12 `social:` commits that were on develop went into the tag too; the bot already ran that code (server `social/` matched develop).
+- Candle: icon is now a tall slim candle (ba277dd); develop merged into `feature/candle` (bf7e7c3), on dev. Still not released, waiting for Alex.
+
 ## 2026-12-10 — update | Threads bot: quieter image brand
 Post images no longer have the StillCasting header or the stillcasting.app footer bar; a small grey mark sits in the bottom-right corner (card.mark). card.trim cuts empty dark rows: images are 1080 wide, between 1080 and 1350 tall. On develop, deployed to stillsocial.
 
