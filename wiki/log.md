@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-12 — update | Threads bot: edits answer back, year link, film row on the span card
+Alex: "bot does not digest my requests" (asked for a link to the birth year). Edits now start with a ✏️ note saying what changed and where; birth_year_cohort carries /born-in/<year>; links are validated against the facts; messages are logged in sqlite `inbox` (text, action, draft); voice notes and edited messages get an answer; photo captions are read. Draft messages are labelled main post / comment / link comment. Career card has a row of 5 films under the span (drafts.gallery). His photo goes on part 2 when there is one, else on the link comment.
+Also since 2026-12-11: the memory question sits inside each draft message; the cast card always shows and rings the last survivors; a photo sent while a draft is open is posted in a comment. Open: photo comment not yet tried on Threads; not in a release tag.
+
 ## 2026-12-11 — fix | Threads bot: custom posting times
 'Reschedule it to 18-00 NY time' went to the writer as an edit (rewrote the text, time unchanged). bot.parse_when now catches schedule/post/move + a time (NY default, 'my time' = Warsaw) before routing. Draft #8 Vera Miles set to 18:00 NY Dec 11.
 
