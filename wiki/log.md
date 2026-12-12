@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-12 — fix | stillcasting v1.267.115: nobody born after a film counts as its cast
+- Alex: The Gold Rush (1925) said "1 still alive". TMDb person 964006 (Joe Smith, an uncredited 1925 extra) carries a namesake's 1975 birthday; no check existed. 436 living + 180 deceased people have a birth date later than a film they act in.
+- First idea (wipe the birth date, set the person unverified) dropped: about half are real people with one stray old credit (John Beck b. 1943 with a 1940 film, Christopher Nolan), and the DB cannot tell which side is wrong. Rule now works per credit (`services/credit_guard.py`): film (not series), year >= 1880, birth year > film year, role not archive/self/voice/narration -> on that film the credit shows as unverified, no dates or photo (`born_after_film: true`), and is out of the living/deceased counts (`get_survivorship_stats`), the `/titles/{slug}/cast` status and year filters, and the last-survivors query. Person records untouched.
+- Not covered (same rule could go there later): per-year film bars, search `living_count`, sitemap/indexable counts, the person page's own filmography.
+- Box tests 453 / 18 / jest 101, build OK; checked on dev against the prod DB (Gold Rush 0 living, last-survivors list unchanged, The Godfather unchanged). Threads check same day: 5 posts, 663 views, 4 site visits.
+
 ## 2026-12-12 — update | Threads bot: edits answer back, year link, film row on the span card
 Alex: "bot does not digest my requests" (asked for a link to the birth year). Edits now start with a ✏️ note saying what changed and where; birth_year_cohort carries /born-in/<year>; links are validated against the facts; messages are logged in sqlite `inbox` (text, action, draft); voice notes and edited messages get an answer; photo captions are read. Draft messages are labelled main post / comment / link comment. Career card has a row of 5 films under the span (drafts.gallery). His photo goes on part 2 when there is one, else on the link comment.
 Also since 2026-12-11: the memory question sits inside each draft message; the cast card always shows and rings the last survivors; a photo sent while a draft is open is posted in a comment. Open: photo comment not yet tried on Threads; not in a release tag.

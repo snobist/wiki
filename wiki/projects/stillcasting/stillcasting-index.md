@@ -36,6 +36,10 @@ Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environme
 - Frontend: `components/Candle.tsx` (`Candle` on the person page, `CandleBadge` in cast rows and `PersonCard` via its `id` prop), `lib/candles.ts` (badges of one page leave as one request). Privacy page has the sentence about it.
 - Dev: `CANDLES_IN_REDIS=1` keeps the counts in dev Redis (the dev DB session is read-only); `bin/stillcasting-dev-up.sh` sets it.
 
+## Release 2026-12-12 — v1.267.115: a cast member born after the film (TMDb namesake mix-ups, e.g. Joe Smith b. 1975 in The Gold Rush 1925) shows as unverified on that film and is not counted as living or dead there (`services/credit_guard.py`; person record untouched).
+
+## Release 2026-12-11 — v1.267.114: candles live.
+
 ## Release 2026-12-11 — v1.267.113: list cards keep one height (photo fills the card, `.ui-card-media` absolute; a tall photo used to stretch its row). Also carries the Threads-bot commits of 12-10, already running.
 
 ## Release 2026-12-09 — v1.267.110: Caddy blocks one scraping address, 74.38.13.14/32 (`@scraper_frontier`; home broadband, may be reassigned — remove if a real visitor turns up).
