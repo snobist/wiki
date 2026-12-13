@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-13 — growth | stillcasting run 36: people +9 %, Google flat, no change
+- GSC 25 impr / 2 clicks (12-05…12-11), nothing re-crawled since 12-06, inspection 1 · 11 · 7 unchanged. Human 559/wk (+5 %), organic + AI 329 (+9 %), ChatGPT 252, Organic Social 1 → 6 (Threads).
+- False-death audit: 59 deaths, 54 OK, 4 day-level Wikidata mismatches (same people, rescans no-op), 1 unconfirmed (robert-craig-morgan, pop 0.7); missed 0 of 303. Searches: 19 (last_log_id 56), all found something.
+- No change, no deploy (prod v1.267.115). Mac was asleep on battery (45 s awake per 15 min): run took 4 h and the audit ran on the box (`/tmp/fdc/` left there). Needs Alex: keep the Mac awake for runs or move them to the box.
+
 ## 2026-12-12 — fix | stillcasting v1.267.115: nobody born after a film counts as its cast
 - Alex: The Gold Rush (1925) said "1 still alive". TMDb person 964006 (Joe Smith, an uncredited 1925 extra) carries a namesake's 1975 birthday; no check existed. 436 living + 180 deceased people have a birth date later than a film they act in.
 - First idea (wipe the birth date, set the person unverified) dropped: about half are real people with one stray old credit (John Beck b. 1943 with a 1940 film, Christopher Nolan), and the DB cannot tell which side is wrong. Rule now works per credit (`services/credit_guard.py`): film (not series), year >= 1880, birth year > film year, role not archive/self/voice/narration -> on that film the credit shows as unverified, no dates or photo (`born_after_film: true`), and is out of the living/deceased counts (`get_survivorship_stats`), the `/titles/{slug}/cast` status and year filters, and the last-survivors query. Person records untouched.
