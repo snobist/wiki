@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-14 — fix | Threads bot: dead bit player named as living
+Dr. No draft (#15, scheduled) said Byron Lee was alive at 91; he died 2008-11-04. Site DB still has persons.byron-lee as living with no wikidata_id. Draft text and card fixed; facts.title_facts now names living cast below the top billing only with a Wikidata id. Then/now photo of Ursula Andress added to the link comment. Open: correct Byron Lee in the DB, look for similar rows; /born-in/<year> has no og:image.
+
 ## 2026-12-13 — growth | stillcasting run 36: people +9 %, Google flat, no change
 - GSC 25 impr / 2 clicks (12-05…12-11), nothing re-crawled since 12-06, inspection 1 · 11 · 7 unchanged. Human 559/wk (+5 %), organic + AI 329 (+9 %), ChatGPT 252, Organic Social 1 → 6 (Threads).
 - False-death audit: 59 deaths, 54 OK, 4 day-level Wikidata mismatches (same people, rescans no-op), 1 unconfirmed (robert-craig-morgan, pop 0.7); missed 0 of 303. Searches: 19 (last_log_id 56), all found something.
