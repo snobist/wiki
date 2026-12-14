@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-14 — decision | Threads bot: star and film first, memory second
+Numbers for 7 posts: star-first 136-685 views, memory-first 34-149; living stars beat dead ones (43, 38); 4 link clicks from 1,265 views. Alex approved: first line = star + film + still alive, memory second, end on a fan question, no 'guess who'. Small sample, recheck after about 10 more posts.
+
 ## 2026-12-14 — fix | Threads bot: dead bit player named as living
 Dr. No draft (#15, scheduled) said Byron Lee was alive at 91; he died 2008-11-04. Site DB still has persons.byron-lee as living with no wikidata_id. Draft text and card fixed; facts.title_facts now names living cast below the top billing only with a Wikidata id. Then/now photo of Ursula Andress added to the link comment. Open: correct Byron Lee in the DB, look for similar rows; /born-in/<year> has no og:image.
 
