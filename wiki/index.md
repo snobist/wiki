@@ -47,6 +47,7 @@ Catalog of every page. One line each. Update on every ingest. (Wiki root: `~/Doc
 
 ## Analyses
 - `analyses/stillcasting-growth/` — dated reports from the scheduled growth run (from 2026-10-06).
+  - `stillcasting-growth/2026-12-15.md` — no change; people +5 % (organic + AI 347), Google flat; audit: Bostan date moved to TMDb's by the rescan; 16 searches, typo tolerance lost 2.
   - `stillcasting-growth/2026-12-13.md` — GSC 25 impr / 2 clicks, nothing re-crawled; human 559/wk (+5 %, organic+AI 329, +9 %); audit 4 day-level mismatches (rescans no-op), 1 unconfirmed; missed 0 of 303; 19 searches (last_log_id 56); no change; Mac asleep on battery, audit run on the box.
   - `stillcasting-growth/2026-12-11.md` — GSC 36 impr / 3 clicks, three person pages got a first impression (12-08); human 538/wk (+13 %, organic+AI 302, +6 %); audit same 6 day-level mismatches (rescans no-op); missed 0 of 300; 12 searches (last_log_id 37, "marry pop" missed Mary Poppins); no change.
   - `stillcasting-growth/2026-12-09.md` — GSC 34 impr / 2 clicks (`/` only); human 481/wk (+16 %, organic+AI flat at 284); audit 6 day-level mismatches (1 fixed by rescan); missed 0; first search-log section (25 searches, last_log_id 25); shipped `/favicon.ico` in v1.267.109.

@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-15 — growth | stillcasting run 37: people +5 %, Google flat, no change
+- GSC 24 impr / 2 clicks (12-06…12-12), nothing re-crawled since 12-06, inspection 1 · 11 · 7 unchanged. Human 560/wk (+3 %), organic + AI 347 (+5 %), ChatGPT 273, Organic Social 8. Bots 97.4 %; new top client: Mac Chrome/150 UA ≈ 2,860 req/h.
+- False-death audit: 65 deaths, 59 OK, 4 day-level Wikidata mismatches (same people, rescans no-op), 1 TMDb mismatch (elisabeta-bostan: rescan moved 12-13 → TMDb's 12-14, now disagrees with Wikidata), 1 unconfirmed (pop 0.7); missed 0 of 334. Searches: 16 (last_log_id 72), 1 not found ("the bishops life" = The Bishop's Wife), "anette haven" missed Annette Haven.
+- No change, no deploy (prod v1.267.116, healthy). Needs Alex: search typo tolerance (3 lost searches in 3 runs); stop rescanning day-level mismatches; Chrome/150 scraper; deaths-checker year rollover in 16 days.
+
 ## 2026-12-14 — decision | Threads bot: star and film first, memory second
 Numbers for 7 posts: star-first 136-685 views, memory-first 34-149; living stars beat dead ones (43, 38); 4 link clicks from 1,265 views. Alex approved: first line = star + film + still alive, memory second, end on a fan question, no 'guess who'. Small sample, recheck after about 10 more posts.
 
