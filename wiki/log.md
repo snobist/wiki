@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-17 — fix | Greta Thunberg false death reverted (Alex's go)
+- `greta-thunberg` (70919) back to `living` via ORM in the worker (provenance `manual`, caches flushed); verified live. TMDb 2297949 still has the vandal date, so a rescan would re-mark her: fix on TMDb is open (Alex).
+- Found: scanner guard 2 cannot revert a retracted death when TMDb has no birth date (`tyler-van-buren`). Details in `analyses/stillcasting-growth/2026-12-17.md` addendum.
+
 ## 2026-12-17 — growth | stillcasting run 38: no change; Greta Thunberg false death needs Alex
 - Audit: `greta-thunberg` (70919) deceased 12-16 from a TMDb vandal date (UNCONFIRMED, pop 0.7 → no action allowed); live on homepage and /died-this-week. `tyler-van-buren` TMDB_RETRACTED, rescan did not revert. 4 day-level mismatches, rescans no-op. Missed deaths 0 of 315.
 - Numbers: GSC 17 impr / 2 clicks, `/` re-crawled 12-17, sitemap fetched 12-15; human 470/wk (engaged 316, flat), organic + AI 337.
