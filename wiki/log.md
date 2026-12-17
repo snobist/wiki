@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-17 — update | Threads bot: outreach replies, search permission
+- stillcasting social: replies under other people's posts (outreach.py, Mac task `threads-replies`, Telegram approval); fame filter; specific topic tags; auto-replies kept on.
+- Meta app: threads_keyword_search added, OAuth redirect https://localhost/, new token via `stillsocial.settoken`. Search returns only own posts until App Review. Open: submit App Review or stay on the Chrome route.
+
 ## 2026-12-17 — fix | Greta Thunberg false death reverted (Alex's go)
 - `greta-thunberg` (70919) back to `living` via ORM in the worker (provenance `manual`, caches flushed); verified live. TMDb 2297949 still has the vandal date, so a rescan would re-mark her: fix on TMDb is open (Alex).
 - Found: scanner guard 2 cannot revert a retracted death when TMDb has no birth date (`tyler-van-buren`). Details in `analyses/stillcasting-growth/2026-12-17.md` addendum.
