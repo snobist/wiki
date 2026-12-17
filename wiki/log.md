@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-17 — growth | stillcasting run 38: no change; Greta Thunberg false death needs Alex
+- Audit: `greta-thunberg` (70919) deceased 12-16 from a TMDb vandal date (UNCONFIRMED, pop 0.7 → no action allowed); live on homepage and /died-this-week. `tyler-van-buren` TMDB_RETRACTED, rescan did not revert. 4 day-level mismatches, rescans no-op. Missed deaths 0 of 315.
+- Numbers: GSC 17 impr / 2 clicks, `/` re-crawled 12-17, sitemap fetched 12-15; human 470/wk (engaged 316, flat), organic + AI 337.
+- Health OK but a Google Cloud scraper (35.208/35.209, 2 addresses) runs at ≈ 57k req/h, load to 4.7. Searches: 71 new (last_log_id 143), half adult; "1953 the wild ones …" found nothing though we have The Wild One.
+- Report: `analyses/stillcasting-growth/2026-12-17.md`. Prod stays v1.267.116.
+
 ## 2026-12-15 — growth | stillcasting run 37: people +5 %, Google flat, no change
 - GSC 24 impr / 2 clicks (12-06…12-12), nothing re-crawled since 12-06, inspection 1 · 11 · 7 unchanged. Human 560/wk (+3 %), organic + AI 347 (+5 %), ChatGPT 273, Organic Social 8. Bots 97.4 %; new top client: Mac Chrome/150 UA ≈ 2,860 req/h.
 - False-death audit: 65 deaths, 59 OK, 4 day-level Wikidata mismatches (same people, rescans no-op), 1 TMDb mismatch (elisabeta-bostan: rescan moved 12-13 → TMDb's 12-14, now disagrees with Wikidata), 1 unconfirmed (pop 0.7); missed 0 of 334. Searches: 16 (last_log_id 72), 1 not found ("the bishops life" = The Bishop's Wife), "anette haven" missed Annette Haven.
