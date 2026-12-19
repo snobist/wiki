@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-19 — growth | stillcasting run 39: no change; audit tool gave a false pass on a cut connection
+- Mac slept (lid closed, battery) through the run: 4 h instead of 20 min. First false-death audit printed "7 OK" of 63; redone in batches: 57 OK, 4 day-level mismatches (new: `faramarz-sadighi`), rescans no-op, 2 unconfirmed obscure. Missed deaths 0 of 325. Greta Thunberg still living.
+- Human 454/wk (was 469), Bing 45, ChatGPT 246; GSC 14 impr, no new Google crawl. Google Cloud scraper gone; new one on 23.230/16 ≈ 4k/h. 32 searches (last_log_id 175), none empty.
+- Open: checker should fail on partial input; `tyler-van-buren` still deceased and now outside the audit window. Report: `analyses/stillcasting-growth/2026-12-19.md`.
+
 ## 2026-12-17 — update | Threads bot: outreach replies, search permission
 - stillcasting social: replies under other people's posts (outreach.py, Mac task `threads-replies`, Telegram approval); fame filter; specific topic tags; auto-replies kept on.
 - Meta app: threads_keyword_search added, OAuth redirect https://localhost/, new token via `stillsocial.settoken`. Search returns only own posts until App Review. Open: submit App Review or stay on the Chrome route.

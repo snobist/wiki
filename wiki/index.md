@@ -47,6 +47,7 @@ Catalog of every page. One line each. Update on every ingest. (Wiki root: `~/Doc
 
 ## Analyses
 - `analyses/stillcasting-growth/` — dated reports from the scheduled growth run (from 2026-10-06).
+  - `stillcasting-growth/2026-12-19.md` — no change; Mac slept through the run, false-death checker passed on 7 of 63 rows (redone: no false deaths); human 454/wk, GSC 14 impr; scraper 23.230/16; 32 searches (last_log_id 175), none empty.
   - `stillcasting-growth/2026-12-17.md` — no change; **Greta Thunberg shown dead (TMDb vandal date, needs Alex)**; human 470/wk (engaged flat), GSC 17 impr, `/` re-crawled 12-17; Google Cloud scraper 57k req/h; 71 searches (last_log_id 143), half adult, Wild One query missed.
   - `stillcasting-growth/2026-12-15.md` — no change; people +5 % (organic + AI 347), Google flat; audit: Bostan date moved to TMDb's by the rescan; 16 searches, typo tolerance lost 2.
   - `stillcasting-growth/2026-12-13.md` — GSC 25 impr / 2 clicks, nothing re-crawled; human 559/wk (+5 %, organic+AI 329, +9 %); audit 4 day-level mismatches (rescans no-op), 1 unconfirmed; missed 0 of 303; 19 searches (last_log_id 56); no change; Mac asleep on battery, audit run on the box.
