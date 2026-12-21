@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-21 — growth | stillcasting run 40: no change; ChatGPT visits down about 30 %
+- Human 389/wk (was 452), all of it ChatGPT (246 → 173, sliding since 12-14; crawlers get 200s, cause unknown); organic 97 (+12). GSC 22 impr / 2 clicks, `/` re-crawled 12-20, sample still 1 · 11 · 7.
+- Audit 56 of 56: 51 OK, 2 day-level mismatches (rescans no-op), 3 unconfirmed obscure; missed 0 of 307. TMDb dropped Greta Thunberg's vandal date. 15 searches (last_log_id 190), none empty.
+- Healthy; 23.230/16 scraper gone, new image scraper on ~17k addresses (≈ 5.9k/h, no load). Open: `tyler-van-buren` still deceased; deaths-checker year rollover in 10 days. Report: `analyses/stillcasting-growth/2026-12-21.md`.
+
 ## 2026-12-19 — growth | stillcasting run 39: no change; audit tool gave a false pass on a cut connection
 - Mac slept (lid closed, battery) through the run: 4 h instead of 20 min. First false-death audit printed "7 OK" of 63; redone in batches: 57 OK, 4 day-level mismatches (new: `faramarz-sadighi`), rescans no-op, 2 unconfirmed obscure. Missed deaths 0 of 325. Greta Thunberg still living.
 - Human 454/wk (was 469), Bing 45, ChatGPT 246; GSC 14 impr, no new Google crawl. Google Cloud scraper gone; new one on 23.230/16 ≈ 4k/h. 32 searches (last_log_id 175), none empty.
