@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-22 — fix | Tyler Van Buren false death reverted (Alex's go)
+- `tyler-van-buren` (663372) deceased 12-04 → `living` via ORM in the worker (provenance `manual`, caches refreshed), verified live. Open: scanner never retracts a death when TMDb has no birth date.
+- Correction: Greta Thunberg was shown dead again 12-18 00:30–12:30 UTC; the scanner reverted it itself. Details: addendum in `analyses/stillcasting-growth/2026-12-21.md`.
+
 ## 2026-12-21 — growth | stillcasting run 40: no change; ChatGPT visits down about 30 %
 - Human 389/wk (was 452), all of it ChatGPT (246 → 173, sliding since 12-14; crawlers get 200s, cause unknown); organic 97 (+12). GSC 22 impr / 2 clicks, `/` re-crawled 12-20, sample still 1 · 11 · 7.
 - Audit 56 of 56: 51 OK, 2 day-level mismatches (rescans no-op), 3 unconfirmed obscure; missed 0 of 307. TMDb dropped Greta Thunberg's vandal date. 15 searches (last_log_id 190), none empty.
