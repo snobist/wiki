@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-22 — fix | Scanner: withdrawn deaths without a birthday (Alex's go; on develop, NOT deployed)
+- Guard 2 now also reverts when TMDb gives no birthday → `unverified`. Needs a `tmdb_scan` death row, no other source, no IMDb and no Wikidata death (≈ 9,800 IMDb-sync deaths have neither birthday nor provenance; they stay). Suites and frontend build green.
+- Dry run on prod 12-22: 3 of 1,180 candidates have no death date on TMDb now: `charles-bernard`, `shelley-elizabeth-skinner`, `alexander-blok`; they go to unverified on their next scan after release, unless Wikidata has a death.
+- Still open: with a birthday, guard 2 does not look at IMDb (~400 persons flip-flop, since 11-19).
+
 ## 2026-12-22 — fix | Tyler Van Buren false death reverted (Alex's go)
 - `tyler-van-buren` (663372) deceased 12-04 → `living` via ORM in the worker (provenance `manual`, caches refreshed), verified live. Open: scanner never retracts a death when TMDb has no birth date.
 - Correction: Greta Thunberg was shown dead again 12-18 00:30–12:30 UTC; the scanner reverted it itself. Details: addendum in `analyses/stillcasting-growth/2026-12-21.md`.
