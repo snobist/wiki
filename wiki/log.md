@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-23 — growth | stillcasting run 41: no change; ChatGPT down again, organic at its highest
+- Human 356/wk (−8 %): ChatGPT 173 → 125 (13–22 a day, no fault on our side), organic 97 → 116. GSC 38 impr / 3 clicks, homepage now shown for generic queries ("whos alive", "actors still alive"); inspection sample unchanged (ninth run).
+- Audit 56 of 56, no false deaths (2 day-level mismatches, rescans no-op; 3 obscure unconfirmed); missed 0 of 318. Site healthy; image scraper gone, new HTML scraper on ~11k addresses (≈ 3,600 pages/h).
+- 36 searches (last_log_id 226), 4 found nothing ("clam bake", a character name, a name in Chinese script, junk). Report: `analyses/stillcasting-growth/2026-12-23.md`.
+- Open: deaths checker year rollover before 01-01; scanner fix 2b51635 on develop not deployed.
+
 ## 2026-12-22 — fix | Scanner: withdrawn deaths without a birthday (Alex's go; on develop, NOT deployed)
 - Guard 2 now also reverts when TMDb gives no birthday → `unverified`. Needs a `tmdb_scan` death row, no other source, no IMDb and no Wikidata death (≈ 9,800 IMDb-sync deaths have neither birthday nor provenance; they stay). Suites and frontend build green.
 - Dry run on prod 12-22: 3 of 1,180 candidates have no death date on TMDb now: `charles-bernard`, `shelley-elizabeth-skinner`, `alexander-blok`; they go to unverified on their next scan after release, unless Wikidata has a death.

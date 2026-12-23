@@ -47,6 +47,7 @@ Catalog of every page. One line each. Update on every ingest. (Wiki root: `~/Doc
 
 ## Analyses
 - `analyses/stillcasting-growth/` — dated reports from the scheduled growth run (from 2026-10-06).
+  - `stillcasting-growth/2026-12-23.md` — no change; ChatGPT 173 → 125 (no fault found), organic 116 (highest), human 356/wk; GSC 38 impr / 3 clicks, homepage shown for generic "who is alive" queries; audit 56 of 56, no false deaths; missed 0 of 318; HTML scraper on ~11k addresses; 36 searches (last_log_id 226), 4 empty.
   - `stillcasting-growth/2026-12-21.md` — no change; ChatGPT visits −30 % (cause unknown, no fault found), human 389/wk, organic 97; GSC 22 impr, `/` re-crawled 12-20; audit 56 of 56, no false deaths, Thunberg date gone from TMDb; image scraper on ~17k addresses; 15 searches (last_log_id 190), none empty.
   - `stillcasting-growth/2026-12-19.md` — no change; Mac slept through the run, false-death checker passed on 7 of 63 rows (redone: no false deaths); human 454/wk, GSC 14 impr; scraper 23.230/16; 32 searches (last_log_id 175), none empty.
   - `stillcasting-growth/2026-12-17.md` — no change; **Greta Thunberg shown dead (TMDb vandal date, needs Alex)**; human 470/wk (engaged flat), GSC 17 impr, `/` re-crawled 12-17; Google Cloud scraper 57k req/h; 71 searches (last_log_id 143), half adult, Wild One query missed.
