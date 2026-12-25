@@ -62,3 +62,7 @@ Homepage + `/legends` + person/title/hub pages all HTTP 200, full server-rendere
 Sitemap total ~162,591 URLs (grew over the session). Security headers exemplary (CSP, HSTS preload,
 X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy). Dynamic OG images.
 Note: ISR cold-start can spike TTFB (~8.7s observed once; steady-state ~0.2s) → cache-warm follow-up.
+
+## Articles (draft 2026-12-26, branch `articles`, not live)
+Hand-written cast stories at `/articles/<slug>`: one H1, Article + BreadcrumbList JSON-LD, canonical, sitemap chunk 0 with `lastmod`, linked from the menu and the homepage text, ~2,000 words each.
+Add one: a file in `frontend/src/content/articles/` + an entry in `index.ts`; never type an age, a count or "is alive" by hand, use the `Cast` helpers. A film that fails to load gives a 5xx on purpose.

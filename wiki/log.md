@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-26 — draft | stillcasting: articles section with three cast stories (branch `articles`, NOT on production)
+- `/articles`, `/articles/{harry-potter-cast-then-and-now, original-star-wars-cast, the-godfather-cast}` in `frontend/src/content/articles/`. Ages, counts and "still alive" come from the title API: a death moves the actor to the losses and drops the "now" text. Main cast = first 20 credited per film.
+- Drafts to read on `https://dev.stillcasting.app:8081/articles` (dev frontend now runs branch `articles`; `stillcasting-dev-up.sh` puts it back on develop). 117 frontend tests and the build green. Facts checked against Wikipedia + our DB on 12-25/26.
+- To publish: Alex's go, merge `articles` into develop, release v1.267.117 (also carries the undeployed scanner fix), then request indexing for the three URLs in Search Console. Timing: HBO's Harry Potter series started 12-25.
+- Found, not fixed: `harry-potter-and-the-prisoner-of-azkaban-2004-movie` stores its 17 leads after the small parts, so its page lists them last. Dates that differ from Wikipedia: Michael Pennington 05-10 (05-07), David Prowse 11-29 (11-28), Roger Lloyd Pack 01-15 (01-16), John Cazale born 12-08 (08-12), Michael Byrne born 1943 (1939), Morgana King born 07-04 (06-04).
+
 ## 2026-12-25 — growth | stillcasting run 42: no change; ChatGPT back on 12-23, human traffic +17 %
 - Human 413/wk (+17 %): ChatGPT 125 → 162 (53 and 44 on 12-23/24, cause unknown as with the fall), organic 116 → 137 (highest). GSC 43 impr / 2 clicks, homepage only, positions 40–50; sitemap index fetched 12-24; inspection sample unchanged (tenth run).
 - Audit 53 of 53, no false deaths (2 day-level mismatches, rescans no-op; 3 obscure unconfirmed); missed 0 of 308. Site healthy, no 5xx; HTML scraper down to ≈ 500/h.
