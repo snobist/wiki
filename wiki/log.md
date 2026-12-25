@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-26 — release | stillcasting v1.267.117: three cast stories + scanner fix (Alex's go)
+- Live since 12-25 23:43 UTC: `/articles`, Harry Potter, original Star Wars and Godfather cast stories; in the sitemap, menu and homepage text. Branch `articles` merged into develop and main.
+- Also live: scanner fix of 12-22 (withdrawn deaths without a birthday go back to unverified). Next growth run: check `charles-bernard`, `shelley-elizabeth-skinner`, `alexander-blok`.
+- Suites green on the merged commit (backend 459, worker 18, frontend 117, build). Open: Alex requests indexing for the three URLs in Search Console; growth runs should add them to the inspection list.
+
 ## 2026-12-26 — draft | stillcasting: articles section with three cast stories (branch `articles`, NOT on production)
 - `/articles`, `/articles/{harry-potter-cast-then-and-now, original-star-wars-cast, the-godfather-cast}` in `frontend/src/content/articles/`. Ages, counts and "still alive" come from the title API: a death moves the actor to the losses and drops the "now" text. Main cast = first 20 credited per film.
 - Drafts to read on `https://dev.stillcasting.app:8081/articles` (dev frontend now runs branch `articles`; `stillcasting-dev-up.sh` puts it back on develop). 117 frontend tests and the build green. Facts checked against Wikipedia + our DB on 12-25/26.
