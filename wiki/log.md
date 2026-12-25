@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-26 — draft | stillcasting: Harry Potter story reworked, Back to the Future added (branch `articles`, not live)
+- Alex's angle: "Harry Potter: The Boy, and the Cast, Who Survived" (characters who die while their actors live, and the reverse). The Google title and URL are unchanged. New: `/articles/back-to-the-future-cast` (43 main cast, 24 alive, 12 died, 7 unconfirmed bit players).
+- On `dev.stillcasting.app:8081/articles`; 121 frontend tests green. To publish: Alex's go → merge into develop, v1.267.118.
+- Left out on purpose: the 2026 civil lawsuits around Crispin Glover (allegations, both sides suing).
+
 ## 2026-12-26 — release | stillcasting v1.267.117: three cast stories + scanner fix (Alex's go)
 - Live since 12-25 23:43 UTC: `/articles`, Harry Potter, original Star Wars and Godfather cast stories; in the sitemap, menu and homepage text. Branch `articles` merged into develop and main.
 - Also live: scanner fix of 12-22 (withdrawn deaths without a birthday go back to unverified). Next growth run: check `charles-bernard`, `shelley-elizabeth-skinner`, `alexander-blok`.
