@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-25 — growth | stillcasting run 42: no change; ChatGPT back on 12-23, human traffic +17 %
+- Human 413/wk (+17 %): ChatGPT 125 → 162 (53 and 44 on 12-23/24, cause unknown as with the fall), organic 116 → 137 (highest). GSC 43 impr / 2 clicks, homepage only, positions 40–50; sitemap index fetched 12-24; inspection sample unchanged (tenth run).
+- Audit 53 of 53, no false deaths (2 day-level mismatches, rescans no-op; 3 obscure unconfirmed); missed 0 of 308. Site healthy, no 5xx; HTML scraper down to ≈ 500/h.
+- 20 searches (last_log_id 246), none empty; Christmas-morning sitting of eight classics; "On the Beach" (1959) ranks third under namesakes. Report: `analyses/stillcasting-growth/2026-12-25.md`.
+- Open: deaths checker year rollover before 01-01; scanner fix 2b51635 on develop not deployed.
+
 ## 2026-12-23 — growth | stillcasting run 41: no change; ChatGPT down again, organic at its highest
 - Human 356/wk (−8 %): ChatGPT 173 → 125 (13–22 a day, no fault on our side), organic 97 → 116. GSC 38 impr / 3 clicks, homepage now shown for generic queries ("whos alive", "actors still alive"); inspection sample unchanged (ninth run).
 - Audit 56 of 56, no false deaths (2 day-level mismatches, rescans no-op; 3 obscure unconfirmed); missed 0 of 318. Site healthy; image scraper gone, new HTML scraper on ~11k addresses (≈ 3,600 pages/h).
