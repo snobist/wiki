@@ -1,5 +1,13 @@
 # Log
 
+## 2026-12-26 — release | stillcasting v1.267.119: deaths checker reads the finished month's page; search knows every film with 100+ votes
+- Alex's go ("fix deploy") on the four open items of the 12-25 growth run. Backend 459 + worker 21 passed, jest 121, build green; live 10:30 UTC, verified.
+- Checker: also reads "Deaths in <previous Month> <year>" (December 2026 after New Year); month pages use `==November 2026==` headers. 41 late November entries had never been seen. `_wiki_deaths_month_pages` in worker tasks.py.
+- Search: `title_votes.json` now 24,044 films (100+ votes, fetched year by year; TMDb discover stops at 10,000) — On the Beach (1959), On the Town (1949) first. `bin/stillcasting-title-votes.sh` fixed (a lost newline had broken it) and extended.
+- Scanner fix 2b51635 was already live: another session released v1.267.117/.118 on 12-25/26.
+- `oleg-kulikovich`, `yang-lin-3`: almost certainly false deaths. TMDb change log: Yang Lin's date was added 12-19 for 12-20 (a future date); Kulikovich's was changed from 11-22 to 12-18. No obituary anywhere, ru/zh Wikipedia and Wikidata have none, a Taiwan paper wrote about Yang Lin as alive on 12-21. Not changed; Alex to decide (TMDb still carries both dates, so a revert would not hold).
+- /data audit (78 %, 54 of 74 G), nothing deleted: media 32.3 G = posters w500 14.5, w300 6.3, profiles w342 7.5, w185 2.7, wiki 1.1, display 0.3. Candidates: files no DB row points to 1.8 G (16,560 poster + 2,259 profile folders); photos of noindex people 2.2 G (55,776 folders, 1.9 G also on TMDb); posters of titles with popularity < 1: 9.6 G (86,523 titles). File list kept on the box: `/tmp/media-files.tsv`, `/tmp/db-titles.tsv`, `/tmp/db-persons.tsv`. Open: Alex's choice.
+
 ## 2026-12-26 — release | stillcasting v1.267.118: reworked Harry Potter story, Back to the Future story (Alex's go)
 - Live since 00:17 UTC; four cast stories in the sitemap, menu and homepage text. Suites green on the released commit (backend 459, worker 18, frontend 121, build).
 - Open: Alex requests indexing for the four article URLs in Search Console. Untracked leftovers from May–June lie in the production checkout (`Dockerfile`, `connectors/persons.py`, `routers/{scanner_service,search_service,tmdb}.py`, `services/persons.py`, `worker/.../Dockerfile`, three `.bak`): not touched, Alex's call.

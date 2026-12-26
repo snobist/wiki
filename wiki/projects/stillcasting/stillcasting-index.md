@@ -40,6 +40,8 @@ Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environme
 
 ## Release 2026-12-26 — v1.267.117: `/articles` with three cast stories (see [[seo-indexing]]); scanner reverts withdrawn deaths without a birthday.
 
+## Release 2026-12-26 — v1.267.119: the Wikipedia deaths checker also reads the finished month's page ("Deaths in <Month> <year>", December after New Year; `_wiki_deaths_month_pages`); search ranks by a votes list of every film with 100+ TMDb votes (24,044; `bin/stillcasting-title-votes.sh` goes year by year). Alex's go.
+
 ## Release 2026-12-12 — v1.267.115: a cast member born after the film (TMDb namesake mix-ups, e.g. Joe Smith b. 1975 in The Gold Rush 1925) shows as unverified on that film and is not counted as living or dead there (`services/credit_guard.py`; person record untouched).
 
 ## Release 2026-12-11 — v1.267.114: candles live.
