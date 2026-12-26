@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-26 — release | stillcasting v1.267.118: reworked Harry Potter story, Back to the Future story (Alex's go)
+- Live since 00:17 UTC; four cast stories in the sitemap, menu and homepage text. Suites green on the released commit (backend 459, worker 18, frontend 121, build).
+- Open: Alex requests indexing for the four article URLs in Search Console. Untracked leftovers from May–June lie in the production checkout (`Dockerfile`, `connectors/persons.py`, `routers/{scanner_service,search_service,tmdb}.py`, `services/persons.py`, `worker/.../Dockerfile`, three `.bak`): not touched, Alex's call.
+
 ## 2026-12-26 — draft | stillcasting: Harry Potter story reworked, Back to the Future added (branch `articles`, not live)
 - Alex's angle: "Harry Potter: The Boy, and the Cast, Who Survived" (characters who die while their actors live, and the reverse). The Google title and URL are unchanged. New: `/articles/back-to-the-future-cast` (43 main cast, 24 alive, 12 died, 7 unconfirmed bit players).
 - On `dev.stillcasting.app:8081/articles`; 121 frontend tests green. To publish: Alex's go → merge into develop, v1.267.118.

@@ -26,7 +26,7 @@ Then URL-inspect (API `urlInspection/index:inspect`, siteUrl `sc-domain:stillcas
 `/recently-deceased`, `/statistics`, `/cause`, `/cause/cancer`, `/spanning-generations`, `/died-this-week`, `/deaths/<current year>`,
 `/born-in/1950`, and titles `the-godfather-1972-movie`, `star-wars-1977-movie`, `12-angry-men-1957-movie`, `psycho-1960-movie`,
 `the-terminator-1984-movie`, `alien-1979-movie`, `the-good-the-bad-and-the-ugly-1966-movie`, `high-noon-1952-movie`.
-Since 2026-12-26 also inspect `/articles/harry-potter-cast-then-and-now`, `/articles/original-star-wars-cast`, `/articles/the-godfather-cast` (report them apart from the 19, so the sample stays comparable).
+Since 2026-12-26 also inspect `/articles/harry-potter-cast-then-and-now`, `/articles/original-star-wars-cast`, `/articles/the-godfather-cast`, `/articles/back-to-the-future-cast` (report them apart from the 19, so the sample stays comparable).
 Record coverageState + lastCrawlTime for each. Quota is 2,000/day; stay under 100.
 
 ## 2. Server health (read-only, over SSH; use `</dev/null` on docker exec, never `docker compose exec -T` inside `bash -s`)

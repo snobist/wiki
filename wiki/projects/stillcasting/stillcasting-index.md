@@ -36,6 +36,8 @@ Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environme
 - Frontend: `components/Candle.tsx` (`Candle` on the person page, `CandleBadge` in cast rows and `PersonCard` via its `id` prop), `lib/candles.ts` (badges of one page leave as one request). Privacy page has the sentence about it.
 - Dev: `CANDLES_IN_REDIS=1` keeps the counts in dev Redis (the dev DB session is read-only); `bin/stillcasting-dev-up.sh` sets it.
 
+## Release 2026-12-26 — v1.267.118: Harry Potter story reworked ("The Boy, and the Cast, Who Survived"), Back to the Future story added.
+
 ## Release 2026-12-26 — v1.267.117: `/articles` with three cast stories (see [[seo-indexing]]); scanner reverts withdrawn deaths without a birthday.
 
 ## Release 2026-12-12 — v1.267.115: a cast member born after the film (TMDb namesake mix-ups, e.g. Joe Smith b. 1975 in The Gold Rush 1925) shows as unverified on that film and is not counted as living or dead there (`services/credit_guard.py`; person record untouched).
