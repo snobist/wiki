@@ -1,5 +1,12 @@
 # Log
 
+## 2026-12-26 — change | stillcasting: media cleanup (78 → 59 %), search v1.267.120, GBU article on dev
+- Media cleanup on Alex's go: local paths nulled for 86,557 titles with popularity < 1 and 47,298 noindex persons that TMDb also has a photo for, then 152,589 folders no DB row points to deleted (14 G). 8,429 Wikipedia-only portraits of noindex people kept (no fallback). Old paths and lists in `/home/ubuntu/media-cleanup-2026-12-26/` on the box. A missing local image shows TMDb's copy (`lib/images.ts`, `ui/Photo`); posters are re-downloaded only when an import job finishes for an indexable title, photos of noindex people never.
+- Lesson: popularity < 1 also cleared well-known films (Home Alone was 0.9958 that week). They show TMDb's poster. Godfather, Star Wars, Back to the Future had no local path before the cleanup either.
+- v1.267.120: search matches typed words that skip words of the title ("the bad the" → The Good, the Bad and the Ugly first; `WORDS_IN_ORDER` in name_index.py, titles only).
+- On develop (c8aad8d), on dev, NOT released: article `/articles/the-good-the-bad-and-the-ugly-cast` (Eastwood died 2026-12-22) and film posters on the /articles list (`LinkCard poster`). Tests green (jest 126). Waits for Alex to read.
+- Open: Rada Rassimov's birth date in our DB (1938-05-07) is her brother Ivan's on some sources (hers may be 1941); TMDb death dates of Kulikovich and Yang Lin still stand.
+
 ## 2026-12-26 — release | stillcasting v1.267.119: deaths checker reads the finished month's page; search knows every film with 100+ votes
 - Alex's go ("fix deploy") on the four open items of the 12-25 growth run. Backend 459 + worker 21 passed, jest 121, build green; live 10:30 UTC, verified.
 - Checker: also reads "Deaths in <previous Month> <year>" (December 2026 after New Year); month pages use `==November 2026==` headers. 41 late November entries had never been seen. `_wiki_deaths_month_pages` in worker tasks.py.
