@@ -16,7 +16,7 @@ Rule: Alex sends every email or post himself. Nothing here has been sent.
     (Her birth year is given as 1929 by some sources and 1930 by others; the DB says 1930.)
   - ~~**Clint Eastwood** is the last of *Where Eagles Dare* and *Kelly's Heroes*~~ **Do not use: he died 2026-12-22.** Both films now have no top-billed star left on our list.
   - **Rita Moreno** (94) is the last of *Singin' in the Rain*. The Plaza Classic Film Festival says the same.
-  - **Hayley Mills** (80) is the last of *The Parent Trap* (1961). **Michael Caine** (93) is the last of *The Italian Job* (1969).
+  - **Hayley Mills** (80) is the last of *The Parent Trap* (1961). ~~**Michael Caine** is the last of *The Italian Job* (1969)~~ **do not use: he died 2026-12-01 (our DB).**
   - **Angie Dickinson** (95) is the last of five: *Rio Bravo*, *Ocean's Eleven*, *Point Blank*, *The Killers*, *Jessica*. This is the strongest hook, but there was no reliable 2026 confirmation that she is alive (and no death report), so check before naming her.
   - Live page (2026-10-15): 983 films checked, 359 with none left, **147** with one left, 22 people who are the last survivor of 2+ films (Margaret O'Brien 4, Kim Novak 4, Debra Paget 3).
   - 2026 deaths that created survivors: Robert Duvall (2026-02-15), which leaves Kim Darby in *True Grit*; Valerie Perrine (2026-03-23), which leaves Jack O'Halloran in *Superman* (1978).
