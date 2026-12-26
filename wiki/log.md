@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-27 — release | stillcasting v1.267.127: story link moved into the header (Alex: "looks duplicated and not well placed")
+- Film pages: one "Read the cast story" button under the intro, no poster or headline. Actor pages: a "Cast stories" row in the details list. The card of .125 is gone.
+- Rule for later: do not repeat the page's own poster or title in a card, and keep the cast directly under the header.
+- Also fixed: the 2001 story was labelled just "2001" on the homepage and in its breadcrumb.
+
 ## 2026-12-27 — release | stillcasting v1.267.125 + .126: story links, living lists checked against the database (Alex's go)
 - Links: all 29 films of the 12 cast stories and every actor with a paragraph in one now show "Read the story" (`StoryLinks`, driven by the article's own film list and profiles).
 - Lists: every 15 min (cache warmer) and after each Wikipedia death, all cached lists are compared with the database (`worker/.../living_lists.py`); wrong ones are rebuilt at once. Before, only the Wikipedia check refreshed lists (103 of 285 deaths in 60 days came another way), and never Legends, Last survivors, Careers or birth years.
