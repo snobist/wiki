@@ -42,7 +42,7 @@ Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environme
 
 ## Articles (cast stories) — `/articles`, since 2026-12-26
 - One file per article in `frontend/src/content/articles/` (type `Article`), registered in `index.ts`; counts, ages and "still alive" come from the title API through `Cast` (first 20 credited per film), so a death moves a person to the losses without an edit. Every living person in `groups` needs a profile, and one of them a `now`. Sitemap, homepage links and the /articles list (with the first film's poster) follow `ARTICLES` by themselves.
-- Alex reads new articles on dev before release. Live: Harry Potter, Back to the Future, Star Wars, Godfather, The Good, the Bad and the Ugly (v1.267.121).
+- Alex reads new articles on dev before release. Twelve live since v1.267.122 (2026-12-26): Harry Potter, Back to the Future, Star Wars, Godfather, The Good, the Bad and the Ugly, first two Dollars films, Once Upon a Time in the West, Karate Kid, Great Escape, Sound of Music, Psycho, 2001.
 
 ## Release 2026-12-26 — v1.267.120 (search: typed words may skip words of the title) and v1.267.121 (GBU article, list posters).
 

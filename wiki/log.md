@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-26 — release | stillcasting v1.267.122: seven more cast stories live (12 articles)
+- On Alex's "Publish all seven" (he chose not to read them on dev first): once-upon-a-time-in-the-west-cast, the-great-escape-cast, 2001-a-space-odyssey-cast, psycho-cast, the-sound-of-music-cast, dollars-trilogy-cast, the-karate-kid-cast. All 200 live; 12 article URLs in sitemap 0, 12 homepage links, 12 posters on /articles.
+- Career details in them are from general knowledge, not source-checked. Open: Alex to request indexing in Search Console (12 articles + /articles); "Claude Cardinale" name, Portia Nelson unverified, Kulikovich / Yang Lin TMDb dates.
+
 ## 2026-12-26 — release | stillcasting v1.267.121: GBU cast article + posters on /articles; seven more articles on dev
 - v1.267.121 live on Alex's "Publish it": `/articles/the-good-the-bad-and-the-ugly-cast` and film posters on the /articles list (`LinkCard poster`, `loadPoster`). Verified live (200, in sitemap and homepage links).
 - On develop (2b2723e), on dev, NOT released: seven articles Alex ordered — once-upon-a-time-in-the-west-cast, the-great-escape-cast, 2001-a-space-odyssey-cast, psycho-cast, the-sound-of-music-cast, dollars-trilogy-cast (first two Dollars films), the-karate-kid-cast (four films). Backend 460, worker 21, jest 154, build green. Career details are from general knowledge, not source-checked; Alex reads them on dev first.
