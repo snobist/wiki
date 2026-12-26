@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-27 — release | stillcasting v1.267.125 + .126: story links, living lists checked against the database (Alex's go)
+- Links: all 29 films of the 12 cast stories and every actor with a paragraph in one now show "Read the story" (`StoryLinks`, driven by the article's own film list and profiles).
+- Lists: every 15 min (cache warmer) and after each Wikipedia death, all cached lists are compared with the database (`worker/.../living_lists.py`); wrong ones are rebuilt at once. Before, only the Wikipedia check refreshed lists (103 of 285 deaths in 60 days came another way), and never Legends, Last survivors, Careers or birth years.
+- .125 found 16 wrong lists but left the rebuild to the backend's refresh, which was crowded out; .126 rebuilds them itself. Verified: 13 wrong → 0. Article film data is now cached 15 min, not 1 h.
+- Open: 9 living records of people who have died, see [[stillcasting-duplicate-pairs-2026-12-27]]; Alex decides. "38 failed" in the warm-up log is old and harmless (birth years like 1025).
+
 ## 2026-12-26 — release | stillcasting v1.267.124: article teasers and descriptions follow the live data (Alex's go)
 - `teaser` is now a function of the cast: the hand-written line while it is true, else a live count (`Cast.tally()`). Same for the living names in the descriptions of 2001, Karate Kid and Sound of Music. A test kills every survivor of each article and fails if a teaser still claims somebody is alive.
 - `/articles` and each story now read all 29 films (cached 1 h): first load after a deploy 3.6 s, then about 0.2 s.

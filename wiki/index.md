@@ -96,6 +96,7 @@ Catalog of every page. One line each. Update on every ingest. (Wiki root: `~/Doc
 - [[mas-news-collector-review-2026-09-23]] — MAS news collector: reliability, filter, clustering, per-source signal outcomes.
 - [[mas-pruning-review-2026-09-23]] — MAS: dead code, runs with no payoff, broken perf stats, proposed schedule.
 - [[jev-laya-for-mas-2026-09-23]] — Jev/Laya decision models vs MAS: where they fit, the Laya-on-earnings-history experiment.
+- [[stillcasting-duplicate-pairs-2026-12-27]] — 23 same-name, same-birthday pairs with one dead and one living record: 9 same person, 11 different, 3 unclear.
 - [[stillcasting-bug-audit-2026-09-14]] — full site/code/prod audit: false-death matcher bug (Jeremy Thomas), sitemap >50k URLs, robots.txt shadowing, 30+ findings.
 
 ## Personal
