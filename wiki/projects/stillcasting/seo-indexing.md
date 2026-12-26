@@ -65,4 +65,4 @@ Note: ISR cold-start can spike TTFB (~8.7s observed once; steady-state ~0.2s) â†
 
 ## Articles (live since v1.267.117, 2026-12-26)
 Hand-written cast stories at `/articles/<slug>`: one H1, Article + BreadcrumbList JSON-LD, canonical, sitemap chunk 0 with `lastmod`, linked from the menu and the homepage text, ~2,000 words each.
-Add one: a file in `frontend/src/content/articles/` + an entry in `index.ts`; never type an age, a count or "is alive" by hand, use the `Cast` helpers. A film that fails to load gives a 5xx on purpose.
+Add one: a file in `frontend/src/content/articles/` + an entry in `index.ts`; never type an age, a count or "is alive" by hand, use the `Cast` helpers (teaser and description too: `c.allAlive(...) ? "â€¦" : c.tally()`). A film that fails to load gives a 5xx on purpose.

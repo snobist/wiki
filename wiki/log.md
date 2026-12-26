@@ -1,9 +1,13 @@
 # Log
 
+## 2026-12-26 — release | stillcasting v1.267.124: article teasers and descriptions follow the live data (Alex's go)
+- `teaser` is now a function of the cast: the hand-written line while it is true, else a live count (`Cast.tally()`). Same for the living names in the descriptions of 2001, Karate Kid and Sound of Music. A test kills every survivor of each article and fails if a teaser still claims somebody is alive.
+- `/articles` and each story now read all 29 films (cached 1 h): first load after a deploy 3.6 s, then about 0.2 s.
+
 ## 2026-12-26 — release | stillcasting v1.267.123: /last-survivors description from live data (Alex's go)
 - It was typed by hand and still named Clint Eastwood (died 2026-12-22) as living. Now built by `lib/lastSurvivors.ts`: Psycho, Vertigo and Dr. No while on the list, then the most popular films. Outreach templates in [[backlinks-outreach]] corrected too.
 - Rivals looked at: whosaliveandwhosdead.com (since 1997, 4,213 people, updated 12-24), DMDB gone (dmdb.cc now unrelated), deadoraliveinfo.com broken; in search the competition is IMDb lists, Looper, SlashFilm, AOL/Yahoo, Ranker.
-- Same risk, not fixed: article teasers are plain text, e.g. Psycho's "Vera Miles is the last of the cast".
+- Same risk, fixed the same evening in v1.267.124: article teasers were plain text, e.g. Psycho's "Vera Miles is the last of the cast".
 
 ## 2026-12-26 — release | stillcasting v1.267.122: seven more cast stories live (12 articles)
 - On Alex's "Publish all seven" (he chose not to read them on dev first): once-upon-a-time-in-the-west-cast, the-great-escape-cast, 2001-a-space-odyssey-cast, psycho-cast, the-sound-of-music-cast, dollars-trilogy-cast, the-karate-kid-cast. All 200 live; 12 article URLs in sitemap 0, 12 homepage links, 12 posters on /articles.
