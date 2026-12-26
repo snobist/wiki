@@ -40,6 +40,12 @@ Full history: `raw/project-wikis/stillcasting-wiki/log.md`. Related: [[environme
 
 ## Release 2026-12-26 — v1.267.117: `/articles` with three cast stories (see [[seo-indexing]]); scanner reverts withdrawn deaths without a birthday.
 
+## Articles (cast stories) — `/articles`, since 2026-12-26
+- One file per article in `frontend/src/content/articles/` (type `Article`), registered in `index.ts`; counts, ages and "still alive" come from the title API through `Cast` (first 20 credited per film), so a death moves a person to the losses without an edit. Every living person in `groups` needs a profile, and one of them a `now`. Sitemap, homepage links and the /articles list (with the first film's poster) follow `ARTICLES` by themselves.
+- Alex reads new articles on dev before release. Live: Harry Potter, Back to the Future, Star Wars, Godfather, The Good, the Bad and the Ugly (v1.267.121).
+
+## Release 2026-12-26 — v1.267.120 (search: typed words may skip words of the title) and v1.267.121 (GBU article, list posters).
+
 ## Release 2026-12-26 — v1.267.119: the Wikipedia deaths checker also reads the finished month's page ("Deaths in <Month> <year>", December after New Year; `_wiki_deaths_month_pages`); search ranks by a votes list of every film with 100+ TMDb votes (24,044; `bin/stillcasting-title-votes.sh` goes year by year). Alex's go.
 
 ## Release 2026-12-12 — v1.267.115: a cast member born after the film (TMDb namesake mix-ups, e.g. Joe Smith b. 1975 in The Gold Rush 1925) shows as unverified on that film and is not counted as living or dead there (`services/credit_guard.py`; person record untouched).

@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-26 — release | stillcasting v1.267.121: GBU cast article + posters on /articles; seven more articles on dev
+- v1.267.121 live on Alex's "Publish it": `/articles/the-good-the-bad-and-the-ugly-cast` and film posters on the /articles list (`LinkCard poster`, `loadPoster`). Verified live (200, in sitemap and homepage links).
+- On develop (2b2723e), on dev, NOT released: seven articles Alex ordered — once-upon-a-time-in-the-west-cast, the-great-escape-cast, 2001-a-space-odyssey-cast, psycho-cast, the-sound-of-music-cast, dollars-trilogy-cast (first two Dollars films), the-karate-kid-cast (four films). Backend 460, worker 21, jest 154, build green. Career details are from general knowledge, not source-checked; Alex reads them on dev first.
+- Data oddities seen while writing: Claudia Cardinale is stored as "Claude Cardinale" (slug `claude-cardinale`); Portia Nelson (`portia-nelson-2`, died 2001) is `unverified`; Rada Rassimov's birth date may be her brother's.
+
 ## 2026-12-26 — change | stillcasting: media cleanup (78 → 59 %), search v1.267.120, GBU article on dev
 - Media cleanup on Alex's go: local paths nulled for 86,557 titles with popularity < 1 and 47,298 noindex persons that TMDb also has a photo for, then 152,589 folders no DB row points to deleted (14 G). 8,429 Wikipedia-only portraits of noindex people kept (no fallback). Old paths and lists in `/home/ubuntu/media-cleanup-2026-12-26/` on the box. A missing local image shows TMDb's copy (`lib/images.ts`, `ui/Photo`); posters are re-downloaded only when an import job finishes for an indexable title, photos of noindex people never.
 - Lesson: popularity < 1 also cleared well-known films (Home Alone was 0.9958 that week). They show TMDb's poster. Godfather, Star Wars, Back to the Future had no local path before the cleanup either.
