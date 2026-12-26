@@ -14,7 +14,7 @@ Rule: Alex sends every email or post himself. Nothing here has been sent.
   - **Ursula Andress** (90 in March 2026) is the last of *Dr. No* (1962), the first Bond film.
   - **Vera Miles** is the last of *Psycho*, *The Searchers* and *The Man Who Shot Liberty Valance*: three canonical films, one survivor.
     (Her birth year is given as 1929 by some sources and 1930 by others; the DB says 1930.)
-  - **Clint Eastwood** (96) is the last of *Where Eagles Dare* and *Kelly's Heroes* (Donald Sutherland died 2024-06-20).
+  - ~~**Clint Eastwood** is the last of *Where Eagles Dare* and *Kelly's Heroes*~~ **Do not use: he died 2026-12-22.** Both films now have no top-billed star left on our list.
   - **Rita Moreno** (94) is the last of *Singin' in the Rain*. The Plaza Classic Film Festival says the same.
   - **Hayley Mills** (80) is the last of *The Parent Trap* (1961). **Michael Caine** (93) is the last of *The Italian Job* (1969).
   - **Angie Dickinson** (95) is the last of five: *Rio Bravo*, *Ocean's Eleven*, *Point Blank*, *The Killers*, *Jessica*. This is the strongest hook, but there was no reliable 2026 confirmation that she is alive (and no death report), so check before naming her.
@@ -51,7 +51,7 @@ Send in this order. One personal email each, spaced over 1–2 weeks after the p
 
 ### B. Second wave
 - Greenbriar Picture Shows (grbrpix@aol.com, active 2026-10-12): data-curiosity angle.
-- 50 Westerns From The 50s (comments/social only): Vera Miles and Eastwood westerns; use a birthday post as the hook (Vera Miles's birthday is Aug 23, Eastwood's May 31).
+- 50 Westerns From The 50s (comments/social only): Vera Miles westerns; use a birthday post as the hook (Vera Miles's birthday is Aug 23).
 - Silver Screenings; Out of the Past (Raquel Stecher, also writes for TCM); I See a Dark Theater (form at /contact).
 - ScreenCrush, "shows with one surviving star" (Stephen Lenz, updated 2025-12-22): TV angle; our page is films only.
 - Looper / Slashfilm 2023–24 "only major actor still alive from Dr. No / Psycho" writers: offer the data for the next one.
@@ -69,6 +69,7 @@ Eva Marie Saint died 2026-10-06; our pipeline recorded it the same day. Use this
 
 
 ## Templates (Alex edits and sends; keep each one personal)
+**Before sending: check every named person on https://stillcasting.app/last-survivors the same day** (Clint Eastwood was still in these texts after he died, corrected 2026-12-26), and update the counts.
 
 ### A. Classic-film blogger / newsletter (email or contact form)
 Subject: Vera Miles is the last one standing from Psycho, The Searchers and Liberty Valance
@@ -79,7 +80,7 @@ Subject: Vera Miles is the last one standing from Psycho, The Searchers and Libe
 >
 > I run StillCasting, a small site that tracks which cast members of a film are still alive. I took the top-billed casts of about 1,000 classic
 > English-language films (1930–1985) and checked who is left. 37 % have no top-billed star alive. In 146 there is exactly one left:
-> Kim Novak for *Vertigo*, Ursula Andress for *Dr. No*, Clint Eastwood for *Where Eagles Dare*, and Vera Miles for three John Ford and
+> Kim Novak for *Vertigo*, Ursula Andress for *Dr. No*, Hayley Mills for *The Parent Trap*, and Vera Miles for three John Ford and
 > Hitchcock classics at once.
 >
 > The full list, updated daily: https://stillcasting.app/last-survivors
@@ -99,8 +100,8 @@ Subject: Data for your "last surviving" beat: 146 classics down to one star
 ### C. Reddit: r/classicfilms (check the sub's self-promotion rule first; post as a discussion, not an ad)
 Title: I checked the top-billed casts of ~1,000 classic films: 146 are down to their last surviving star
 
-> Some I didn't expect: Vera Miles is the last top-billed actor alive from Psycho, The Searchers *and* Liberty Valance. Clint Eastwood is the last
-> from both Where Eagles Dare and Kelly's Heroes. Rita Moreno is the last from Singin' in the Rain.
+> Some I didn't expect: Vera Miles is the last top-billed actor alive from Psycho, The Searchers *and* Liberty Valance. Hayley Mills is the last
+> from The Parent Trap. Rita Moreno is the last from Singin' in the Rain.
 >
 > Method: the first 10 billed cast (TMDb order) of the 1,500 most popular English-language films from 1930–1985. A film is skipped if any of
 > those 10 has an unverified status. 37 % have nobody left.

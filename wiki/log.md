@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-26 — release | stillcasting v1.267.123: /last-survivors description from live data (Alex's go)
+- It was typed by hand and still named Clint Eastwood (died 2026-12-22) as living. Now built by `lib/lastSurvivors.ts`: Psycho, Vertigo and Dr. No while on the list, then the most popular films. Outreach templates in [[backlinks-outreach]] corrected too.
+- Rivals looked at: whosaliveandwhosdead.com (since 1997, 4,213 people, updated 12-24), DMDB gone (dmdb.cc now unrelated), deadoraliveinfo.com broken; in search the competition is IMDb lists, Looper, SlashFilm, AOL/Yahoo, Ranker.
+- Same risk, not fixed: article teasers are plain text, e.g. Psycho's "Vera Miles is the last of the cast".
+
 ## 2026-12-26 — release | stillcasting v1.267.122: seven more cast stories live (12 articles)
 - On Alex's "Publish all seven" (he chose not to read them on dev first): once-upon-a-time-in-the-west-cast, the-great-escape-cast, 2001-a-space-odyssey-cast, psycho-cast, the-sound-of-music-cast, dollars-trilogy-cast, the-karate-kid-cast. All 200 live; 12 article URLs in sitemap 0, 12 homepage links, 12 posters on /articles.
 - Career details in them are from general knowledge, not source-checked. Open: Alex to request indexing in Search Console (12 articles + /articles); "Claude Cardinale" name, Portia Nelson unverified, Kulikovich / Yang Lin TMDb dates.
