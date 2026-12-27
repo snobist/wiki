@@ -1,8 +1,13 @@
 # Log
 
+## 2026-12-27 — ship | stillcasting v1.267.131: films ranked by TMDb votes; 851 missing films imported
+Known for = `titles.vote_count` (new, migration 0034) x size of the part, a series counts x8, two per film series; filmography within a year: real parts by votes, then appearances as oneself. Votes refresh weekly (`refresh_title_votes_task`, Sun 04:20 UTC, ~2.5 min).
+Imported (Alex's go) all 851 of the 5,000 most rated films that were absent or without cast, by setting their cancelled jobs back to `pending` in batches; ~5,000 new people scanned. Import itself does not cascade (one title, max 50 credits per job).
+Open: films ranked 5,000-10,000 not checked, series not checked, the other ~290,000 cancelled jobs stay cancelled and `import_filmography` still never retries a failed job.
+
 ## 2026-12-27 — query | stillcasting: well-known films missing from the database
 Found via Ralph Fiennes (no In Bruges, The English Patient, Conclave). The import-cascade cleanup of 2026-09-09 set 291,007 movie and 38,919 series jobs to `failed`; `import_filmography` skips a title that has any job, failed ones too, so they are never retried.
-Of the 5,000 films with most TMDb votes 851 are absent or have no cast (82 of the top 1,000: Wonder Woman, Get Out, 1917...). Known-for order also favours new releases (current `popularity`, no vote count stored). Nothing changed yet, waiting for Alex.
+Of the 5,000 films with most TMDb votes 851 are absent or have no cast (82 of the top 1,000: Wonder Woman, Get Out, 1917...). Known-for order also favours new releases (current `popularity`, no vote count stored). Fixed the same day, see the entry above.
 
 ## 2026-12-27 — ship | stillcasting v1.267.129, "Known for" row on actor pages
 Up to 8 famous films/series above the filmography, each with "7 of 48 alive" (same counting rule as the film's page). `backend services/known_for.py`: TMDb popularity x size of the part; no self/archive/host roles, no series guest spots, none for fewer than 3 titles. v1.267.130: compact on desktop (`ui-rail--compact`, 8 in one line, 527 → 386 px; Alex's ask), phone unchanged. Closes the open item below.
