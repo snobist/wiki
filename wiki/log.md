@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-27 — growth | stillcasting run 43: no change; ChatGPT holds at 42–55 a day, human traffic +24 %
+- Human 512/wk (+24 %): ChatGPT 162 → 220, organic 137 → 142, Direct 99 → 136. GSC 43 impr / 3 clicks, homepage only; inspection sample unchanged (eleventh run); the 4 sampled cast stories were crawled 12-26, not indexed yet.
+- Audit 51 of 51, no false deaths (1 day-level mismatch, rescan no-op; 2 obscure unconfirmed); missed 0 of 293. Site healthy on v1.267.127, `/data` 56 %; new scraper network 82.80/16 ≈ 4,460 req/h.
+- 59 searches (last_log_id 305), 39 opened, 3 empty. *Dracula* (1931) is missing from the database (searched three times); "frankenstein 1931" finds nothing though the film exists. Report: `analyses/stillcasting-growth/2026-12-27.md`.
+- No change and no deploy: Mac dozing on battery; cast stories need two runs to read.
+
 ## 2026-12-27 — release | Threads bot: "Tune my question" (Alex's ask)
 - Button 🎛 under the daily question and `/tuneidea <line>` (alone it asks for the line). Alex writes a rough line; its first word is the tone ("Provocative. ..."), the rest is his idea. The bot finishes it into a normal draft; nothing is posted without his tap. `talk.tune`, `TUNE_SYSTEM`, `bot.tune_post`; edits keep the tone.
 - Rule in the prompt: the tone changes how he says it, never how much he claims (first try turned "better for me" into "no Odyssey beats it").
