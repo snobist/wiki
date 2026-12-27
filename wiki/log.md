@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-27 — release | Threads bot: "Tune my question" (Alex's ask)
+- Button 🎛 under the daily question and `/tuneidea <line>` (alone it asks for the line). Alex writes a rough line; its first word is the tone ("Provocative. ..."), the rest is his idea. The bot finishes it into a normal draft; nothing is posted without his tap. `talk.tune`, `TUNE_SYSTEM`, `bot.tune_post`; edits keep the tone.
+- Rule in the prompt: the tone changes how he says it, never how much he claims (first try turned "better for me" into "no Odyssey beats it").
+- Telegram command menu set at start (`bot.MENU`). Commit 7b7aa15 on develop; `social/` on the box checked out from develop, so it is staged there until the next site release. Tests: `social/tests/test_tune.py`.
+
 ## 2026-12-27 — release | stillcasting v1.267.127: story link moved into the header (Alex: "looks duplicated and not well placed")
 - Film pages: one "Read the cast story" button under the intro, no poster or headline. Actor pages: a "Cast stories" row in the details list. The card of .125 is gone.
 - Rule for later: do not repeat the page's own poster or title in a card, and keep the cast directly under the header.
