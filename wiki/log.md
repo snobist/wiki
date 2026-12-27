@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-27 — ops | Nightly database backups on the OCI box
+Set up and restore-tested (Alex's ask): [[backups]]. Open: no copy off the server yet.
+
 ## 2026-12-27 — query | OCI box: state and backups
 Two disks, not mirrored: `sda` 47 G system, `sdb` 75 G `/data` (all of Docker, all databases). OCI: no backup policy on either volume, no boot volume backup; the only data-volume backup is `StillCastinBackup`, 2026-06-03. No dump job on the box. Nightly `pg_dump` proposed to Alex, not set up.
 `kasm_db` main process has used ~1 core since about 2026-12-04 (restart proposed). `oci` CLI works after `oci session authenticate`; "port 8181 in use" = an older login attempt still running.

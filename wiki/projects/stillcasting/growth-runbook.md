@@ -114,6 +114,8 @@ More gotchas (2026-10-15): nothing after the image name in `docker run … postg
 pre-pull images with `docker pull -q` so pull noise doesn't push the pytest summary out of `tail`; the deploy Action does `git reset --hard <tag>` ~3 min before
 containers are recreated, so wait on the frontend container's `CreatedAt`, not `git describe`, and prune only after recreation.
 
+Backup check (read-only, every run): the newest `~/backups/20*` folder on the box must be < 36 h old and the last line of `~/backups/backup.log` must say `ok`; otherwise report it first ([[backups]]).
+
 ## 5. Record
 `wiki/analyses/stillcasting-growth/YYYY-MM-DD.md` (metrics table with deltas, findings, the change or "no change" + why, deploy tag, open items,
 anything that "needed Alex"); add the page to [[index]] under Analyses on first creation; one `## YYYY-MM-DD — growth | …` entry in [[log]];
