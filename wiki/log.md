@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-27 — ship | stillcasting v1.267.128, article SEO + clickable photos
+Four SEO gaps fixed ([[seo-indexing]]); in articles the actor's photo now opens the actor (reader feedback).
+Open: "known films" row on actor pages (same reader). Ranking tried read-only: `popularity` × billing weight, no self/archive roles, gives sensible picks. Alex undecided.
+
 ## 2026-12-27 — query | SEO check of the stillcasting articles
 On-page clean; 5 of 13 URLs crawled but not indexed, 8 unknown to Google. Details in [[seo-indexing]]. Small fixes offered to Alex, none made.
 
