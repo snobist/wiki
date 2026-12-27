@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-27 — query | SEO check of the stillcasting articles
+On-page clean; 5 of 13 URLs crawled but not indexed, 8 unknown to Google. Details in [[seo-indexing]]. Small fixes offered to Alex, none made.
+
 ## 2026-12-27 — growth | stillcasting run 43: no change; ChatGPT holds at 42–55 a day, human traffic +24 %
 - Human 512/wk (+24 %): ChatGPT 162 → 220, organic 137 → 142, Direct 99 → 136. GSC 43 impr / 3 clicks, homepage only; inspection sample unchanged (eleventh run); the 4 sampled cast stories were crawled 12-26, not indexed yet.
 - Audit 51 of 51, no false deaths (1 day-level mismatch, rescan no-op; 2 obscure unconfirmed); missed 0 of 293. Site healthy on v1.267.127, `/data` 56 %; new scraper network 82.80/16 ≈ 4,460 req/h.

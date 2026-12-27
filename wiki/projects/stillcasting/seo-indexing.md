@@ -66,3 +66,7 @@ Note: ISR cold-start can spike TTFB (~8.7s observed once; steady-state ~0.2s) â†
 ## Articles (live since v1.267.117, 2026-12-26)
 Hand-written cast stories at `/articles/<slug>`: one H1, Article + BreadcrumbList JSON-LD, canonical, sitemap chunk 0 with `lastmod`, linked from the menu and the homepage text, ~2,000 words each.
 Add one: a file in `frontend/src/content/articles/` + an entry in `index.ts`; never type an age, a count or "is alive" by hand, use the `Cast` helpers (teaser and description too: `c.allAlive(...) ? "â€¦" : c.tally()`). A film that fails to load gives a 5xx on purpose.
+
+SEO check 2026-12-27 (12 articles + hub): on-page is clean (200, canonical, index, one H1, Article + Breadcrumb JSON-LD, 453 internal links all 200).
+GSC: hub, Harry Potter, BTTF, Star Wars, Godfather crawled 12-26 evening = "Crawled - currently not indexed"; the other 8 unknown (Google last read the sitemap 12-24).
+Same state as the hubs, so the block is site-wide, not the articles. Small gaps, not fixed: generic og:image, llms.txt lists 4 of 12, `dateModified` is typed by hand, organization as author.
