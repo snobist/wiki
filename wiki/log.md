@@ -1,7 +1,7 @@
 # Log
 
 ## 2026-12-27 — ship | stillcasting v1.267.129, "Known for" row on actor pages
-Up to 8 famous films/series above the filmography, each with "7 of 48 alive" (same counting rule as the film's page). `backend services/known_for.py`: TMDb popularity x size of the part; no self/archive/host roles, no series guest spots, none for fewer than 3 titles. Closes the open item below.
+Up to 8 famous films/series above the filmography, each with "7 of 48 alive" (same counting rule as the film's page). `backend services/known_for.py`: TMDb popularity x size of the part; no self/archive/host roles, no series guest spots, none for fewer than 3 titles. v1.267.130: compact on desktop (`ui-rail--compact`, 8 in one line, 527 → 386 px; Alex's ask), phone unchanged. Closes the open item below.
 
 ## 2026-12-27 — ship | stillcasting v1.267.128, article SEO + clickable photos
 Four SEO gaps fixed ([[seo-indexing]]); in articles the actor's photo now opens the actor (reader feedback).
