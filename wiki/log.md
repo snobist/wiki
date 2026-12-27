@@ -1,9 +1,12 @@
 # Log
 
+## 2026-12-27 — ops | stillcasting: 1,450 more films and 1,180 series imported
+Same method and cause as the entry below (Alex's go). The 10,000 most rated films (381+ votes) and the 5,000 most rated series (87+ votes) on TMDb are now all in the database with a cast; recount shows 0 missing. 12,016 new people scanned. No code change.
+
 ## 2026-12-27 — ship | stillcasting v1.267.131: films ranked by TMDb votes; 851 missing films imported
 Known for = `titles.vote_count` (new, migration 0034) x size of the part, a series counts x8, two per film series; filmography within a year: real parts by votes, then appearances as oneself. Votes refresh weekly (`refresh_title_votes_task`, Sun 04:20 UTC, ~2.5 min).
 Imported (Alex's go) all 851 of the 5,000 most rated films that were absent or without cast, by setting their cancelled jobs back to `pending` in batches; ~5,000 new people scanned. Import itself does not cascade (one title, max 50 credits per job).
-Open: films ranked 5,000-10,000 not checked, series not checked, the other ~290,000 cancelled jobs stay cancelled and `import_filmography` still never retries a failed job.
+Open: the other ~287,000 cancelled jobs stay cancelled and `import_filmography` still never retries a failed job.
 
 ## 2026-12-27 — query | stillcasting: well-known films missing from the database
 Found via Ralph Fiennes (no In Bruges, The English Patient, Conclave). The import-cascade cleanup of 2026-09-09 set 291,007 movie and 38,919 series jobs to `failed`; `import_filmography` skips a title that has any job, failed ones too, so they are never retried.
