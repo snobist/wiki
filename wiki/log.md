@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-27 — query | OCI box: state and backups
+Two disks, not mirrored: `sda` 47 G system, `sdb` 75 G `/data` (all of Docker, all databases). OCI: no backup policy on either volume, no boot volume backup; the only data-volume backup is `StillCastinBackup`, 2026-06-03. No dump job on the box. Nightly `pg_dump` proposed to Alex, not set up.
+`kasm_db` main process has used ~1 core since about 2026-12-04 (restart proposed). `oci` CLI works after `oci session authenticate`; "port 8181 in use" = an older login attempt still running.
+
 ## 2026-12-27 — ops | stillcasting: 1,450 more films and 1,180 series imported
 Same method and cause as the entry below (Alex's go). The 10,000 most rated films (381+ votes) and the 5,000 most rated series (87+ votes) on TMDb are now all in the database with a cast; recount shows 0 missing. 12,016 new people scanned. No code change.
 
