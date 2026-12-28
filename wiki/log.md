@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-28 — release | stillcasting v1.267.133: Clint Eastwood added to "Remembered in 2026" (Alex: "missing Clint")
+- He died 2026-12-22 and was `deceased` in the database from the Wikipedia check (TMDb and Wikidata agree), but the homepage list is hand-curated (`backend/src/stillcasting_api/remembered.py`) and nobody had added him. Caption: "The Man with No Name · Dirty Harry".
+- Gap: nothing prompts for a new entry when a very famous person dies. The candidates script (`bin/stillcasting-remembered-candidates.py`) also lists, not added: Frankie Valli (12-20), Geneviève Bujold (12-18), Lance Henriksen (12-17), Stacy Keach, Tom Skerritt, Eric Dane, James Van Der Beek. Alex decides.
+
 ## 2026-12-28 — release | stillcasting v1.267.132: a title followed by its year finds that film (Alex: "2. fix")
 - "frankenstein 1931" found nothing although the film exists (growth run 43). Now, when a search finds no title and ends in a year, the name is searched and that year comes first, then a year either side, then the rest (`search_service._split_year`, `search(..., _year)`). Its cast leads the actors.
 - Titles that end in a year ("Wonder Woman 1984", "Blade Runner 2049") are found as typed, as before. Tests in `backend/tests/test_search_ranking.py`. Harness green: 483 backend, 39 worker, 187 jest, build OK.
