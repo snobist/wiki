@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-28 — release | stillcasting v1.267.132: a title followed by its year finds that film (Alex: "2. fix")
+- "frankenstein 1931" found nothing although the film exists (growth run 43). Now, when a search finds no title and ends in a year, the name is searched and that year comes first, then a year either side, then the rest (`search_service._split_year`, `search(..., _year)`). Its cast leads the actors.
+- Titles that end in a year ("Wonder Woman 1984", "Blade Runner 2049") are found as typed, as before. Tests in `backend/tests/test_search_ranking.py`. Harness green: 483 backend, 39 worker, 187 jest, build OK.
+- Also released with it: two Threads bot commits from other sessions (80a560e, c732646). Still open from run 43: *Dracula* (1931) missing, `cherry-potter` pair, 82.80/16, deaths checker on 01-01.
+
 ## 2026-12-27 — ops | Nightly database backups on the OCI box
 Set up and restore-tested (Alex's ask): [[backups]]. Open: no copy off the server yet.
 
