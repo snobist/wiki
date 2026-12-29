@@ -48,6 +48,7 @@ Catalog of every page. One line each. Update on every ingest. (Wiki root: `~/Doc
 
 ## Analyses
 - `analyses/stillcasting-growth/` — dated reports from the scheduled growth run (from 2026-10-06).
+  - `stillcasting-growth/2026-12-29.md` — no change; human 611/wk (+20 %), ChatGPT 282, organic 164; GSC 32 impr / 1 click, homepage only, `/` re-crawled 12-28; cast stories crawled but not indexed; audit 48 of 48, missed 0 of 284; 15 searches (last_log_id 320)
   - `stillcasting-growth/2026-12-27.md` — no change; ChatGPT 162 → 220 (42–55/day), human 512/wk (+24 %); GSC 43 impr / 3 clicks, homepage only; cast stories crawled 12-26, not indexed; audit 51 of 51, missed 0 of 293; 59 searches (id 305), Dracula 1931 missing.
   - `stillcasting-growth/2026-12-25.md` — no change; ChatGPT back (125 → 162, 53/day on 12-23), organic 137 (highest), human 413/wk (+17 %); GSC 43 impr / 2 clicks, homepage only; audit 53 of 53, no false deaths; missed 0 of 308; 20 searches (last_log_id 246), none empty.
   - `stillcasting-growth/2026-12-23.md` — no change; ChatGPT 173 → 125 (no fault found), organic 116 (highest), human 356/wk; GSC 38 impr / 3 clicks, homepage shown for generic "who is alive" queries; audit 56 of 56, no false deaths; missed 0 of 318; HTML scraper on ~11k addresses; 36 searches (last_log_id 226), 4 empty.
