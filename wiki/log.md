@@ -1,5 +1,8 @@
 # Log
 
+## 2026-12-29 — ops | Weekly OCI disk backups on
+Policy `weekly-keep-2` on both volumes plus two first backups ([[backups]]). On 12-28 a CLI login landed in the work tenancy; two create requests were refused there, nothing made.
+
 ## 2026-12-29 — growth | stillcasting run 45 (second today): no change; nothing moved since the morning run
 - Same data windows as run 44, so identical numbers: human 611/wk, GSC 32 impressions / 1 click, `/` only; nothing re-crawled; cast stories still "crawled, not indexed".
 - Audit 48 of 48, no false deaths, no rescan; missed 0 of 288. Site healthy on v1.267.134, `/data` 58 %, backup 8 h old.
