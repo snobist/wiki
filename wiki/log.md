@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-29 — release | stillcasting v1.267.137: fixes for the audit's high findings (Alex: "Fix the highs")
+- Commit 1398aa3. Frontend: every JSON-LD block goes through `jsonLdHtml()` (`frontend/src/lib/jsonld.ts`, escapes `<`, `>`, `&`); sitemap encodes title slugs. Backend: `POST /import-jobs` accepts only a numeric TMDb id. FoodFit (sw kcal-v34): `date`/`meal`/`mode` from the address validated, Back link escaped. Split Money (sw split-money-v11): `ret` must be an existing group id, Back link escaped.
+- Harness green: 491 backend, 39 worker, 200 jest, build OK. Verified live: JSON-LD blocks parse and hold no raw `<`; a non-numeric import id gets 422; new PWA files served.
+- Covers audit findings 1, 2, 4, 5, 6 and mediums 20, 23, 24, 25. NOT fixed: finding 3 (production still on the placeholder admin password and signing key; Alex must set new values in the box `.env`, then a startup check can be added). 21 other mediums and 84 lows open; report in `~/security-audit-skill/stillcasting/run-1/FINAL-REPORT.md`.
+
 ## 2026-12-29 — audit | stillcasting: Cloudflare security-audit skill, full plan, on commit e8b4563
 - Skill installed at `~/.claude/skills/security-audit` (from github.com/cloudflare/security-audit-skill, commit ff8913c). Source-code audit, not a live scan. All files in `~/security-audit-skill/stillcasting/run-1/` (outside the repo and OneDrive; lists unfixed defects, keep private): `FINAL-REPORT.md`, `report/findings.json`, `report/baseline.json`.
 - Result: 112 findings (0 critical, 6 high, 22 medium, 84 low), 27 primitives, 64 facts for the owner, 5 refuted. About 160 sub-agents, about 16.5 M sub-agent tokens; it used up one 5-hour limit. Reviewers ran at effort medium as sub-agents of the session (the Claude CLI cannot use the app's sign-in), so read-only was by instruction only; some used read-only shell commands.
