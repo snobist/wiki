@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-29 — release | stillcasting v1.267.138: backend refuses to start on placeholder admin secrets
+- Alex set a new `ADMIN_PASSWORD` and `JWT_SECRET_KEY` on the box with the new command `stillcasting-set-admin-secrets` (`bin/stillcasting-set-admin-secrets.sh`, linked in `~/.local/bin`; `--check` reports the state without printing values, `--key-only` rotates the signing key). This closes audit finding 3.
+- Commit 0508f75: `require_real_admin_secrets()` in `config.py`, called first in `main.py`; stops the server when either value is empty or `change-me-before-deploy`. Harness green: 501 backend, 39 worker, 200 jest, build OK. Live: health 200, 0 restarts, check refuses the placeholder. Dev site rebuilt so it no longer runs on the old values.
+- All six high findings of the audit are now closed. Open: 18 mediums, 84 lows (`~/security-audit-skill/stillcasting/run-1/FINAL-REPORT.md`).
+
 ## 2026-12-29 — release | stillcasting v1.267.137: fixes for the audit's high findings (Alex: "Fix the highs")
 - Commit 1398aa3. Frontend: every JSON-LD block goes through `jsonLdHtml()` (`frontend/src/lib/jsonld.ts`, escapes `<`, `>`, `&`); sitemap encodes title slugs. Backend: `POST /import-jobs` accepts only a numeric TMDb id. FoodFit (sw kcal-v34): `date`/`meal`/`mode` from the address validated, Back link escaped. Split Money (sw split-money-v11): `ret` must be an existing group id, Back link escaped.
 - Harness green: 491 backend, 39 worker, 200 jest, build OK. Verified live: JSON-LD blocks parse and hold no raw `<`; a non-numeric import id gets 422; new PWA files served.
