@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-29 — release | stillcasting v1.267.135: Home Alone and Die Hard cast stories live (Alex: "Publish both")
+- `/articles/home-alone-cast` and `/articles/die-hard-cast` (commits ff720c6, f35bad6). Harness on f35bad6 green: 483 backend, 39 worker, 197 jest, build OK. Live: both 200 as Googlebot, self-canonical, Article JSON-LD; 14 article URLs in sitemap 0, on the homepage and in llms.txt. Images pruned, `/data` 58 %.
+- Open: Alex requests indexing for the two new URLs and the eight never-crawled stories, and resubmits the sitemap. Career details not source-checked. Lighthouse (Alex's screenshots): llms.txt has bare URLs, the audit wants Markdown links — small fix offered, not done.
+
 ## 2026-12-29 — content | stillcasting: Home Alone and Die Hard cast stories written, on dev, NOT published
 - Alex: "write two more articles today" (Home Alone, first two films; Die Hard series). `frontend/src/content/articles/home-alone.tsx` (`/articles/home-alone-cast`, 2 films, 26 main actors, 19 alive) and `die-hard.tsx` (`/articles/die-hard-cast`, 5 films, 92 main actors, 60 alive, 10 unconfirmed). Commits ff720c6 + f35bad6 on `develop`, pushed.
 - Harness on ff720c6: 483 backend, 39 worker, 197 jest, build OK. f35bad6 changes one FAQ sentence only and was not re-tested. Both pages 200 on dev.stillcasting.app:8081.
