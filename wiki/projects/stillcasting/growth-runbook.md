@@ -59,6 +59,7 @@ What the run may do about it (this is the ONE exception to "no production writes
   status is `presumed_deceased`; otherwise list it under Needs Alex (the Wikidata scan writes a date but does NOT flip a living person).
 - **Check the entry count, not only the missed count (2026-12-07):** 14 days ≈ 250–300 Wikipedia entries. Wikipedia moves finished months from "Deaths in <year>" to
   "Deaths in <Month> <year>"; the script reads both since 2026-12-07 and prints a WARNING for days without entries. A "0 missed" with a WARNING is not a pass.
+- **Since v1.267.139 (2026-12-29):** the hourly Wikipedia task returns `held` (popularity 5+ waiting for Wikidata or 2 hours) and `withdrawn` (line left the page, no source has the death; provenance `wikipedia_retraction`). Report any `wikipedia_retraction` row of the last 14 days (`select person_id, notes, recorded_at from status_provenance where source_type='wikipedia_retraction' and recorded_at > now() - interval '14 days'`) under the false-death audit, and check each by hand: a wrong withdrawal is a missed death. The scanner now defers any unconfirmed TMDb death of a popularity 5+ person, old dates included, so `UNCONFIRMED` with popularity >= 5 should no longer appear as deceased.
 - Also report anything with `date_of_death` in the future. Put a "False-death audit" table in the report even when everything is OK.
 
 ## 2c. New searches (read-only, every run) — added 2026-12-08, Alex's request

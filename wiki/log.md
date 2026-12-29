@@ -1,5 +1,13 @@
 # Log
 
+## 2026-12-29 — release | stillcasting v1.267.139: false-death fixes from the audit (Alex: "Fix false deaths")
+- Audit findings 12 and 16 (commits 0f210bc…4c3a96f). Alex chose both rules.
+- Scanner: a TMDb death of a person with popularity 5+ needs IMDb's death list or Wikidata, whatever the claimed date (the old 7-day window was keyed on the date the vandal picks). Wikidata is now also asked by IMDb id. Fresh date: re-scan in 6 h; old date: next regular scan, logged, not published.
+- Wikipedia deaths page: popularity 5+ is published at once if Wikidata has the death, else after the line has stayed 2 hours (Redis `wp_deaths_hold:<year>`). Everybody else as before.
+- Withdrawal: a death published from that page alone in the last 7 days (`wp_deaths_written_at:<year>`) is withdrawn when the line is gone on two runs in a row and TMDb, IMDb and Wikidata all show no death; a source that does not answer = retry. Provenance `wikipedia_retraction`. Deaths published before this release are never withdrawn.
+- Harness green: 507 backend, 48 worker, 200 jest, build OK. Live: checks verified in the worker (Rickman confirmed, Willis and Gadot not); the hourly task ran clean on the new code (held 0, withdrawn 0). A real hold or withdrawal has not happened yet, so those paths are tested only by unit tests.
+- Known cost: a well-known person whose real death only TMDb reports stays unpublished until IMDb or Wikidata has it. About 580 persons have popularity 5+; 7 such deaths came from the Wikipedia page in 60 days.
+
 ## 2026-12-29 — release | stillcasting v1.267.138: backend refuses to start on placeholder admin secrets
 - Alex set a new `ADMIN_PASSWORD` and `JWT_SECRET_KEY` on the box with the new command `stillcasting-set-admin-secrets` (`bin/stillcasting-set-admin-secrets.sh`, linked in `~/.local/bin`; `--check` reports the state without printing values, `--key-only` rotates the signing key). This closes audit finding 3.
 - Commit 0508f75: `require_real_admin_secrets()` in `config.py`, called first in `main.py`; stops the server when either value is empty or `change-me-before-deploy`. Harness green: 501 backend, 39 worker, 200 jest, build OK. Live: health 200, 0 restarts, check refuses the placeholder. Dev site rebuilt so it no longer runs on the old values.
