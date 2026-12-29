@@ -1,5 +1,9 @@
 # Log
 
+## 2026-12-29 — release | stillcasting v1.267.136: llms.txt entries are Markdown links (Alex: "Fix llms.txt")
+- Lighthouse's agentic-browsing audit said "File does not appear to contain any links": the entries were bare URLs. Now `- [name](url): notes` for the 9 key pages and all 14 cast stories (`frontend/src/app/llms.txt/route.ts`, commit e8b4563); the `/persons/{slug}` and `/titles/{slug}` patterns moved to the Format section. Test in `article-seo.test.tsx`. Harness green: 483 backend, 39 worker, 197 jest, build OK. Live: 23 links.
+- Open: Alex re-runs Lighthouse to confirm the audit passes (not re-run by Claude). Other Lighthouse items left as they are: Next.js CSS, GA tag weight, TMDb poster size.
+
 ## 2026-12-29 — release | stillcasting v1.267.135: Home Alone and Die Hard cast stories live (Alex: "Publish both")
 - `/articles/home-alone-cast` and `/articles/die-hard-cast` (commits ff720c6, f35bad6). Harness on f35bad6 green: 483 backend, 39 worker, 197 jest, build OK. Live: both 200 as Googlebot, self-canonical, Article JSON-LD; 14 article URLs in sitemap 0, on the homepage and in llms.txt. Images pruned, `/data` 58 %.
 - Open: Alex requests indexing for the two new URLs and the eight never-crawled stories, and resubmits the sitemap. Career details not source-checked. Lighthouse (Alex's screenshots): llms.txt has bare URLs, the audit wants Markdown links — small fix offered, not done.
