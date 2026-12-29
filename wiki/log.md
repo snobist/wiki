@@ -1,5 +1,11 @@
 # Log
 
+## 2026-12-29 — audit | stillcasting: Cloudflare security-audit skill, full plan, on commit e8b4563
+- Skill installed at `~/.claude/skills/security-audit` (from github.com/cloudflare/security-audit-skill, commit ff8913c). Source-code audit, not a live scan. All files in `~/security-audit-skill/stillcasting/run-1/` (outside the repo and OneDrive; lists unfixed defects, keep private): `FINAL-REPORT.md`, `report/findings.json`, `report/baseline.json`.
+- Result: 112 findings (0 critical, 6 high, 22 medium, 84 low), 27 primitives, 64 facts for the owner, 5 refuted. About 160 sub-agents, about 16.5 M sub-agent tokens; it used up one 5-hour limit. Reviewers ran at effort medium as sub-agents of the session (the Claude CLI cannot use the app's sign-in), so read-only was by instruction only; some used read-only shell commands.
+- Report is marked INCOMPLETE by the script: dependency check read nothing from `social/requirements.txt`; cross-unit round 2 not run (needs library sources downloaded); variant search capped at 10 of 24.
+- Finding 3 (admin password / signing key) was checked read-only on the box and holds in production: needs Alex now. Nothing fixed yet.
+
 ## 2026-12-29 — release | stillcasting v1.267.136: llms.txt entries are Markdown links (Alex: "Fix llms.txt")
 - Lighthouse's agentic-browsing audit said "File does not appear to contain any links": the entries were bare URLs. Now `- [name](url): notes` for the 9 key pages and all 14 cast stories (`frontend/src/app/llms.txt/route.ts`, commit e8b4563); the `/persons/{slug}` and `/titles/{slug}` patterns moved to the Format section. Test in `article-seo.test.tsx`. Harness green: 483 backend, 39 worker, 197 jest, build OK. Live: 23 links.
 - Open: Alex re-runs Lighthouse to confirm the audit passes (not re-run by Claude). Other Lighthouse items left as they are: Next.js CSS, GA tag weight, TMDb poster size.
