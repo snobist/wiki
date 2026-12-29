@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-29 — content | stillcasting: Home Alone and Die Hard cast stories written, on dev, NOT published
+- Alex: "write two more articles today" (Home Alone, first two films; Die Hard series). `frontend/src/content/articles/home-alone.tsx` (`/articles/home-alone-cast`, 2 films, 26 main actors, 19 alive) and `die-hard.tsx` (`/articles/die-hard-cast`, 5 films, 92 main actors, 60 alive, 10 unconfirmed). Commits ff720c6 + f35bad6 on `develop`, pushed.
+- Harness on ff720c6: 483 backend, 39 worker, 197 jest, build OK. f35bad6 changes one FAQ sentence only and was not re-tested. Both pages 200 on dev.stillcasting.app:8081.
+- Open: Alex's "publish" (next tag after v1.267.134; re-run the harness first). Career details are from general knowledge, not source-checked. Then request indexing for the two new URLs plus the eight stories Google has never fetched (list in `analyses/stillcasting-growth/2026-12-29.md` follow-up: 2001, Dollars, Once Upon a Time in the West, Psycho, GBU, Great Escape, Karate Kid, Sound of Music).
+
 ## 2026-12-29 — ops | Weekly OCI disk backups on
 Policy `weekly-keep-2` on both volumes plus two first backups ([[backups]]). On 12-28 a CLI login landed in the work tenancy; two create requests were refused there, nothing made.
 
