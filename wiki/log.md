@@ -1,5 +1,10 @@
 # Log
 
+## 2026-12-29 — growth | stillcasting run 45 (second today): no change; nothing moved since the morning run
+- Same data windows as run 44, so identical numbers: human 611/wk, GSC 32 impressions / 1 click, `/` only; nothing re-crawled; cast stories still "crawled, not indexed".
+- Audit 48 of 48, no false deaths, no rescan; missed 0 of 288. Site healthy on v1.267.134, `/data` 58 %, backup 8 h old.
+- 0 new searches (last_log_id still 320); Caddy shows only the Threads bot on `/api/search`. Appended to `analyses/stillcasting-growth/2026-12-29.md`.
+
 ## 2026-12-29 — growth | stillcasting run 44: no change; human traffic +20 %, Google still homepage only
 - Human sessions 508 → 611 a week; ChatGPT 220 → 282 (37–53 a day for six days), organic 142 → 164 (best day 35 on 12-27). GSC 32 impressions / 1 click, `/` only; `/` re-crawled 12-28. Four cast stories still "crawled, not indexed" (crawled 12-26).
 - Audit 48 of 48, no false deaths (2 obscure unconfirmed, no rescan queued); missed 0 of 284. Site healthy on v1.267.134, `/data` 58 %, backup 7 h old. 82.80/16 scraper stopped on its own.
