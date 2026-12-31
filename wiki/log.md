@@ -1,5 +1,12 @@
 # Log
 
+## 2026-12-31 — growth | stillcasting run 46: Google impressions 32 → 56 (homepage only), ChatGPT halved for two days, no change
+- Report: `analyses/stillcasting-growth/2026-12-31.md`. Prod v1.267.139, healthy, backup ok. Nothing released.
+- Human sessions 605 → 601; ChatGPT 21 and 27 on 12-29/12-30 after six days at 37–53. Cast stories still "Crawled - currently not indexed" (call it about 01-05).
+- False-death audit 47/47: one day-level WIKIDATA_MISMATCH (`alain-jerome`, 12-30 vs 12-29), rescan queued, no change. Missed deaths 0 of 310.
+- Searches: 48 new (last_log_id 368), 36 opened, 2 not found (film + actor in one query). Three adult titles reachable from search: for Alex.
+- Open: year rollover of the deaths checker on 01-01, to be checked by the next run.
+
 ## 2026-12-29 — release | stillcasting v1.267.139: false-death fixes from the audit (Alex: "Fix false deaths")
 - Audit findings 12 and 16 (commits 0f210bc…4c3a96f). Alex chose both rules.
 - Scanner: a TMDb death of a person with popularity 5+ needs IMDb's death list or Wikidata, whatever the claimed date (the old 7-day window was keyed on the date the vandal picks). Wikidata is now also asked by IMDb id. Fresh date: re-scan in 6 h; old date: next regular scan, logged, not published.
