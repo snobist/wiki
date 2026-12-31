@@ -1,5 +1,12 @@
 # Log
 
+## 2026-12-31 — release | stillcasting v1.267.140: Terminator cast story
+- New article `/articles/terminator-cast` (The Terminator + Terminator 2; `frontend/src/content/articles/terminator.tsx`), Alex's request. 37 main cast: 17 alive, 11 dead, 9 unverified.
+- Harness: 507 backend / 48 worker / 205 jest / build OK. Live: 200, canonical, Article JSON-LD, in sitemap/0.xml, llms.txt, /articles, homepage.
+- The tag also released f0d0c28 (social: sarcastic third version for outreach replies), which another session had left on develop.
+- Harness note: start it as `nohup bash ~/.dev-round/predeploy.sh` (the file is no longer executable).
+- Open: Alex to request indexing in Search Console.
+
 ## 2026-12-31 — growth | stillcasting run 46: Google impressions 32 → 56 (homepage only), ChatGPT halved for two days, no change
 - Report: `analyses/stillcasting-growth/2026-12-31.md`. Prod v1.267.139, healthy, backup ok. Nothing released.
 - Human sessions 605 → 601; ChatGPT 21 and 27 on 12-29/12-30 after six days at 37–53. Cast stories still "Crawled - currently not indexed" (call it about 01-05).
