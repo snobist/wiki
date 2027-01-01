@@ -1,5 +1,12 @@
 # Log
 
+## 2027-01-01 — infra | outside check of stillcasting.app on the home router
+- `/jffs/scripts/sitecheck.sh` on the RT-BE92U (master copy `bin/router-sitecheck.sh`), cron `sitecheck` every 5 min, re-registered by one line added to `/jffs/scripts/services-start` (backup `/jffs/services-start.bak.202701011400`, and `~/Documents/router-backups/jffs-scripts.202701011353.tgz`).
+- Checks homepage, `/api/homepage/milestone-birthdays`, an article, a film page, a person page, search, `/api/health`: 200 within 15 s plus expected text. Two failed runs in a row → Telegram via @stillcasting_bot; hourly reminder; one "back up" message. Silent when the home line is down.
+- Bot token + chat id copied from the box `.env` to `/jffs/configs/sitecheck.env` (600) on the router, Alex's choice. `--status` prints, `--test` sends a test; last run in `/tmp/sitecheck/last`.
+- Tested: test message sent; simulated failure alerted on run 2 only and cleared on recovery; cron run seen 13:55. Not tested: a reboot of the router.
+- Not done (Alex: router only for now): the detailed check on the server.
+
 ## 2027-01-01 — incident | stillcasting homepage down since New Year, fixed in v1.267.141
 - Cause: `/api/homepage/milestone-birthdays` built `MAKE_DATE(2027, 2, 29)` for a living person born on 29 February (1932 + 95) → HTTP 500, and the homepage timed out. Other pages and `/api/health` stayed up. Not caused by v1.267.140.
 - Fix 6365b6b (first of the month + day - 1) was committed on develop at 09:54 UTC by another session but not released; released as v1.267.141 about 12:25 UTC. Homepage 200, endpoint 200, no more errors in the backend log.
