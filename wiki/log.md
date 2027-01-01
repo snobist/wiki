@@ -1,5 +1,10 @@
 # Log
 
+## 2027-01-01 — release | stillcasting v1.267.144: FAQPage structured data on every cast story
+- `articles/[slug]/page.tsx` adds a FAQPage block built from the printed "Questions people ask" (`plainText()` in `content/articles/cast.tsx` strips links and italics), so answers follow the database like the page does. Alex's go-ahead.
+- Harness: 508 backend / 48 worker / 227 jest (16 new, one per story) / build OK. Live: parsed on 3 stories, question counts match, no markup in answers.
+- Not checked: Google's Rich Results Test. Google shows FAQ rich results only for a few government and health sites since 2023, so expect no visible change in Google; the data serves Bing and AI crawlers.
+
 ## 2027-01-01 — release | stillcasting v1.267.142 + .143: American Pie story; articles newest first, /articles scales
 - v1.267.142: `/articles/american-pie-cast` ("Where Are They Now?" framing, Alex's request: what happened to the actors, same page layout). 39 main cast, 37 alive, 2 dead. `shortTitle` now also strips ": Where/What…". Also carries the two January test fixes.
 - v1.267.143: `ARTICLES` is sorted newest first (add new stories at the end of `WRITTEN` in `content/articles/index.ts`). `/articles`: card grid (1–3 columns), pages of 24 (`?page=N`, 404 past the end), "All cast stories, A to Z" link list on every page. Homepage names the 20 newest (`HOME_STORIES`), each story links the 8 newest others (`MORE_STORIES`) + "All cast stories".
