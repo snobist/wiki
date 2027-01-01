@@ -1,5 +1,11 @@
 # Log
 
+## 2027-01-01 — incident | stillcasting homepage down since New Year, fixed in v1.267.141
+- Cause: `/api/homepage/milestone-birthdays` built `MAKE_DATE(2027, 2, 29)` for a living person born on 29 February (1932 + 95) → HTTP 500, and the homepage timed out. Other pages and `/api/health` stayed up. Not caused by v1.267.140.
+- Fix 6365b6b (first of the month + day - 1) was committed on develop at 09:54 UTC by another session but not released; released as v1.267.141 about 12:25 UTC. Homepage 200, endpoint 200, no more errors in the backend log.
+- Two worker tests failed only because of the date (January reads last year's page too; a fixture's age no longer fitted 2027). Test-only fixes 3534593, e8b2e89 on develop, not tagged. Harness: 508 / 48 / 205 / build OK.
+- Open: health check looks only at `/api/health`, so a dead homepage is not noticed; no alert exists.
+
 ## 2027-01-01 — growth | homepage down since midnight UTC (leap-day bug), fix on develop not deployed
 - `/` and `/milestones` time out since 2027-01-01 00:00 UTC: `/homepage/milestone-birthdays` 500s on `MAKE_DATE(2027, 2, 29)` (born 1932-02-29, turning 95). `/api/health` stayed 200.
 - Fix `6365b6b` on `develop` (first of month + day − 1) with a test; box harness: backend 508 passed, jest 205 passed, build ok. NOT deployed (unhealthy site = report only). Alex: release as v1.267.141.
