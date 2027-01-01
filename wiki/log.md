@@ -1,5 +1,11 @@
 # Log
 
+## 2027-01-01 — growth | homepage down since midnight UTC (leap-day bug), fix on develop not deployed
+- `/` and `/milestones` time out since 2027-01-01 00:00 UTC: `/homepage/milestone-birthdays` 500s on `MAKE_DATE(2027, 2, 29)` (born 1932-02-29, turning 95). `/api/health` stayed 200.
+- Fix `6365b6b` on `develop` (first of month + day − 1) with a test; box harness: backend 508 passed, jest 205 passed, build ok. NOT deployed (unhealthy site = report only). Alex: release as v1.267.141.
+- Two worker tests in `test_wikipedia_deaths_matching.py` fail since the year change (not touched). Prod deaths checker handles 2027 fine.
+- Audits: 46 deaths, 1 day-level mismatch (alain-jerome, rescan no-op), 0 missed of 311. Searches: 7 new, last_log_id 375. Report: `analyses/stillcasting-growth/2027-01-01.md`.
+
 ## 2026-12-31 — release | stillcasting v1.267.140: Terminator cast story
 - New article `/articles/terminator-cast` (The Terminator + Terminator 2; `frontend/src/content/articles/terminator.tsx`), Alex's request. 37 main cast: 17 alive, 11 dead, 9 unverified.
 - Harness: 507 backend / 48 worker / 205 jest / build OK. Live: 200, canonical, Article JSON-LD, in sitemap/0.xml, llms.txt, /articles, homepage.
