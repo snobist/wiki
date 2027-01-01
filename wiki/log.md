@@ -1,5 +1,12 @@
 # Log
 
+## 2027-01-01 — release | stillcasting v1.267.142 + .143: American Pie story; articles newest first, /articles scales
+- v1.267.142: `/articles/american-pie-cast` ("Where Are They Now?" framing, Alex's request: what happened to the actors, same page layout). 39 main cast, 37 alive, 2 dead. `shortTitle` now also strips ": Where/What…". Also carries the two January test fixes.
+- v1.267.143: `ARTICLES` is sorted newest first (add new stories at the end of `WRITTEN` in `content/articles/index.ts`). `/articles`: card grid (1–3 columns), pages of 24 (`?page=N`, 404 past the end), "All cast stories, A to Z" link list on every page. Homepage names the 20 newest (`HOME_STORIES`), each story links the 8 newest others (`MORE_STORIES`) + "All cast stories".
+- Harness: 508 backend / 48 worker / 211 jest / build OK. Live checked in the browser at 1680 px and phone width.
+- Gotcha: a Next page component must not give its props a default (`= {}`); jest passes, the build fails.
+- Open: FAQ sections have no FAQPage structured data; Alex to request indexing for the new stories.
+
 ## 2027-01-01 — infra | outside check of stillcasting.app on the home router
 - `/jffs/scripts/sitecheck.sh` on the RT-BE92U (master copy `bin/router-sitecheck.sh`), cron `sitecheck` every 5 min, re-registered by one line added to `/jffs/scripts/services-start` (backup `/jffs/services-start.bak.202701011400`, and `~/Documents/router-backups/jffs-scripts.202701011353.tgz`).
 - Checks homepage, `/api/homepage/milestone-birthdays`, an article, a film page, a person page, search, `/api/health`: 200 within 15 s plus expected text. Two failed runs in a row → Telegram via @stillcasting_bot; hourly reminder; one "back up" message. Silent when the home line is down.
